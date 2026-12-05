@@ -89,7 +89,7 @@
   }
   .hero-grid{
     display:grid; grid-template-columns: 1.25fr .75fr; gap:36px;
-    padding:40px 0 44px; align-items:center;
+    padding:34px 0 38px; align-items:center;
   }
   @media (max-width:860px){ .hero-grid{grid-template-columns:1fr; padding:30px 0 34px; gap:28px} }
   .hero-eyebrow{
@@ -123,7 +123,7 @@
   .btn-ghost{background:transparent; color:var(--parchment)}
   .btn-ghost:hover{border-color:var(--bronze-bright); color:var(--bronze-bright)}
   .hero-figure{
-    justify-self:end; width:min(340px, 78vw);
+    justify-self:end; width:min(300px, 78vw);
     border:1px solid var(--line); border-radius:18px; overflow:hidden;
     box-shadow:0 24px 60px rgba(0,0,0,.45);
     background:var(--teal);
@@ -138,11 +138,11 @@
   .hero-figure figcaption b{color:var(--bronze-bright); font-weight:700}
 
   /* ---------- sections ---------- */
-  section{padding:40px 0}
-  @media (max-width:640px){ section{padding:36px 0} }
+  section{padding:34px 0}
+  @media (max-width:640px){ section{padding:30px 0} }
   #panegyrics{padding-top:22px}
   @media (max-width:640px){ #panegyrics{padding-top:18px} }
-  .section-head{margin-bottom:24px; max-width:46em}
+  .section-head{margin-bottom:20px; max-width:46em}
   .kicker{
     font-family:"Source Sans 3", system-ui, sans-serif;
     font-size:12.5px; font-weight:700; letter-spacing:.24em; text-transform:uppercase;
@@ -167,7 +167,7 @@
   .panegyrics-viewport:hover .panegyrics-track{animation-play-state:paused}
   @keyframes panegyrics-scroll{from{transform:translateX(0)} to{transform:translateX(-50%)}}
   .panegyrics-group{display:flex; gap:16px; padding-right:16px}
-  .panegyric{flex:0 0 auto; width:min(430px, 82vw); background:var(--panel); border:1px solid var(--line-soft); border-radius:var(--radius); padding:18px 20px; margin:0}
+  .panegyric{flex:0 0 auto; width:min(430px, 82vw); background:var(--panel); border:1px solid var(--line-soft); border-radius:var(--radius); padding:16px 18px; margin:0}
   .panegyric blockquote{margin:0 0 14px; font-size:17px; line-height:1.5; font-style:italic; color:var(--parchment)}
   .panegyric figcaption{font-family:"Source Sans 3", system-ui, sans-serif; font-size:12.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--bronze-bright); font-weight:700}
   @media (prefers-reduced-motion: reduce){ .panegyrics-track{animation:none} .panegyrics-viewport{overflow-x:auto} }
@@ -210,11 +210,11 @@
     transition:border-color .18s ease, transform .18s ease;
   }
   .card:hover{border-color:var(--line); transform:translateY(-3px)}
-  .card-media{aspect-ratio:4/3.1; overflow:hidden; background:var(--teal)}
+  .card-media{aspect-ratio:3/2; overflow:hidden; background:var(--teal)}
   .card-media img{width:100%; height:100%; object-fit:cover}
   .card-media img.fit-top{object-position:center 18%}
   .card-media img.fit-center{object-position:center 42%}
-  .card-body{padding:16px 16px 18px; display:flex; flex-direction:column; gap:8px; flex:1}
+  .card-body{padding:14px 16px 16px; display:flex; flex-direction:column; gap:8px; flex:1}
   .card-series{
     font-family:"Source Sans 3", system-ui, sans-serif; font-size:12px; font-weight:700;
     letter-spacing:.18em; text-transform:uppercase; color:var(--bronze-bright); margin:0;
@@ -227,7 +227,7 @@
   }
 
   /* latest rail */
-  .latest{padding:32px 0 8px}
+  .latest{padding:26px 0 6px}
   .latest-head{display:flex; align-items:baseline; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:16px}
   .latest-head h2{font-size:clamp(23px, 3vw, 31px); margin:0}
   .latest-head .kicker{margin:0 0 6px}
@@ -268,7 +268,7 @@
   .sr-only{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
   .letter-box{
     background:linear-gradient(135deg, rgba(178,148,96,.13), rgba(178,148,96,.03));
-    border:1px solid var(--line); border-radius:18px; padding:26px;
+    border:1px solid var(--line); border-radius:18px; padding:22px;
     display:grid; grid-template-columns:1.1fr .9fr; gap:26px; align-items:center;
   }
   @media (max-width:860px){ .letter-box{grid-template-columns:1fr; padding:22px 18px} }
@@ -377,7 +377,7 @@
   .contact-box .hero-ctas{justify-content:center}
 
   footer{
-    border-top:1px solid var(--line); padding:26px 0 32px; background:var(--teal-2);
+    border-top:1px solid var(--line); padding:22px 0 28px; background:var(--teal-2);
   }
   .support-row{
     display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap;
@@ -403,12 +403,14 @@
     /* Oratio section */
     .oratio-cover{width:160px; height:160px; object-fit:cover; border-radius:14px; display:block; margin:0 0 18px}
     .episodes{list-style:none; margin:0 0 16px; padding:0; display:flex; flex-direction:column; gap:14px; max-width:46em}
-    .episode{border:1px solid var(--line-soft); border-radius:14px; padding:14px 16px}
+    .episode{border:1px solid var(--line-soft); border-radius:14px; padding:12px 14px}
     .episode h3{margin:6px 0 8px}
     .episode h3 a{color:inherit; text-decoration:none}
     .episode h3 a:hover{color:var(--bronze-bright); text-decoration:underline}
     .episode .desc{margin:0 0 6px}
-  .game-art{width:100%; height:auto; display:block; border:1px solid var(--line-soft); border-radius:10px; margin:0 0 14px}
+  .game-art{width:100%; max-width:300px; height:auto; display:block; border:1px solid var(--line-soft); border-radius:10px; margin:0 auto 14px}
+    #games .episodes{display:grid; grid-template-columns:1fr 1fr; align-items:start}
+    @media (max-width:760px){ #games .episodes{grid-template-columns:1fr} }
     .podcast-badges{display:flex; gap:10px; flex-wrap:wrap; margin:0 0 16px}
     .podcast-badges a{border:1px solid var(--line-soft); border-radius:999px; padding:8px 14px; color:var(--bronze-bright); text-decoration:none; font-weight:700}
     .podcast-badges a:hover{border-color:var(--bronze-bright)}
@@ -420,7 +422,7 @@
   <div class="wrap topstrip-inner">
     <a class="handle" href="https://www.instagram.com/armorica9/" target="_blank" rel="noopener noreferrer">@armorica9</a>
     <nav class="topnav" aria-label="Page sections">
-      <a href="#point">Purpose</a>
+      <a href="#point">About</a>
       <a href="#collections">Collections</a>
       <a href="https://medievalrhetor.github.io/videos/">Teaching Videos</a>
       <a href="#letter">Get the Epistola!</a>
