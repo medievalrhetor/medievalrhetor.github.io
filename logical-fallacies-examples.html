@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logical Fallacies: 30 Fallacies with Worked Examples</title>
+<meta name="description" content="30 logical fallacies, each defined in plain words with a worked historical example — the straw man, ad hominem, the slippery slope, begging the question, and more — from the Arm Yourself index.">
+<link rel="canonical" href="https://medievalrhetor.github.io/logical-fallacies-examples.html">
+<meta property="og:title" content="Logical Fallacies Examples">
+<meta property="og:description" content="30 logical fallacies, each defined in plain words with a worked historical example — the straw man, ad hominem, the slippery slope, begging the question, and more — from the Arm Yourself index.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://medievalrhetor.github.io/logical-fallacies-examples.html">
+<link rel="icon" href="data:," />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#112529; --teal-2:#0c1b1f; --ink:#081214; --panel:#162e33; --panel-2:#1a363c;
+    --parchment:#f0e9d0; --parchment-dim:#d8d0b4; --muted:#a8b0a4;
+    --bronze:#b29460; --bronze-bright:#d4af6e; --line:rgba(178,148,96,.32); --line-soft:rgba(240,233,208,.12);
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0; background:var(--ink); color:var(--parchment);
+    font-family:"EB Garamond", Georgia, serif; font-size:19px; line-height:1.6; -webkit-font-smoothing:antialiased}
+  a{color:var(--bronze-bright)}
+  .sans{font-family:"Source Sans 3", system-ui, sans-serif}
+  .wrap{width:min(1120px, calc(100% - 40px)); margin:0 auto}
+  .topstrip{border-bottom:1px solid var(--line-soft); background:rgba(8,18,20,.92); position:sticky; top:0; z-index:20; backdrop-filter:blur(10px)}
+  .topstrip-inner{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 0}
+  .handle{font-family:"Source Sans 3", system-ui, sans-serif; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--bronze-bright); text-decoration:none; font-weight:700; white-space:nowrap}
+  .topnav{display:flex; gap:22px; flex-wrap:wrap; justify-content:flex-end}
+  .topnav a{font-family:"Source Sans 3", system-ui, sans-serif; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--parchment-dim); text-decoration:none; font-weight:600}
+  .topnav a:hover{color:var(--parchment)}
+  .hero{background:radial-gradient(900px 500px at 15% -10%, rgba(178,148,96,.14), transparent 60%), linear-gradient(180deg, var(--teal) 0%, var(--teal-2) 78%, var(--ink) 100%); border-bottom:1px solid var(--line); padding:56px 0 48px}
+  .hero-eyebrow{font-family:"Source Sans 3", system-ui, sans-serif; letter-spacing:.28em; font-size:13px; font-weight:700; text-transform:uppercase; color:var(--bronze-bright); margin:0 0 18px}
+  h1.display{font-family:"Cinzel", serif; font-weight:800; font-size:clamp(36px, 6vw, 64px); line-height:1.02; margin:0 0 18px; color:var(--parchment)}
+  .hero p{max-width:46em; color:var(--parchment-dim); font-size:20px}
+  .hero p strong{color:var(--parchment)}
+  .device{background:var(--panel); border:1px solid var(--line-soft); border-radius:var(--radius); padding:22px 26px; margin:18px 0}
+  .device h3{font-family:"Cinzel", serif; font-size:24px; margin:0 0 8px; color:var(--parchment)}
+  .device p{margin:0 0 12px; color:var(--parchment-dim)}
+  .device p:last-child{margin-bottom:0}
+  .sectionhead{font-family:"Cinzel", serif; font-size:34px; color:var(--bronze-bright); border-bottom:1px solid var(--line); padding-bottom:6px; margin:44px 0 8px}
+  .sectionintro{color:var(--parchment-dim); max-width:46em}
+  .tablewrap{overflow-x:auto; margin:18px 0}
+  table.extable{border-collapse:collapse; width:100%; min-width:760px; background:var(--panel); border:1px solid var(--line-soft); border-radius:var(--radius); overflow:hidden}
+  .extable th{font-family:"Source Sans 3", system-ui, sans-serif; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--bronze); text-align:left; padding:14px 18px; border-bottom:1px solid var(--line); background:var(--panel-2)}
+  .extable td{padding:16px 18px; border-bottom:1px solid var(--line-soft); vertical-align:top; color:var(--parchment-dim); font-size:18px}
+  .extable tr:last-child td{border-bottom:none}
+  .extable td.dname{white-space:nowrap}
+  .extable td.dname a{font-family:"Cinzel", serif; font-size:20px; color:var(--parchment); text-decoration:none}
+  .extable td.dname a:hover{color:var(--bronze-bright)}
+  .dgloss{font-style:italic; font-size:16px; color:var(--bronze-bright); white-space:normal}
+  .deckbanner{margin:22px 0 0; background:var(--panel); border:1px solid var(--line); border-radius:var(--radius);
+    padding:13px 20px; font-family:"Source Sans 3", system-ui, sans-serif; font-size:16.5px; line-height:1.45; color:var(--parchment-dim)}
+  .deckbanner strong{color:var(--parchment)}
+  .deckbanner a{font-weight:700; white-space:nowrap}
+  footer{border-top:1px solid var(--line); margin-top:56px; padding:30px 0 44px; color:var(--muted); font-size:17px}
+  footer .signoff{color:var(--parchment-dim); font-style:italic}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ItemList",
+      "name": "Logical Fallacies Examples",
+      "numberOfItems": 30,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Ad Verecundiam",
+            "description": "Prestige as proof.",
+            "url": "https://medievalrhetor.github.io/devices.html#ad-verecundiam"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Argumentum Ad Hominem",
+            "description": "At the person.",
+            "url": "https://medievalrhetor.github.io/devices.html#argumentum-ad-hominem"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Argumentum Ad Populum",
+            "description": "Crowd as proof.",
+            "url": "https://medievalrhetor.github.io/devices.html#argumentum-ad-populum"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Appeal To Pity",
+            "description": "Tears, entered as evidence.",
+            "url": "https://medievalrhetor.github.io/devices.html#appeal-to-pity"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Argumentum Ad Baculum",
+            "description": "By threat.",
+            "url": "https://medievalrhetor.github.io/devices.html#argumentum-ad-baculum"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Appeal To Tradition",
+            "description": "It has always been done this way.",
+            "url": "https://medievalrhetor.github.io/devices.html#appeal-to-tradition"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Argumentum Ad Novitatem",
+            "description": "The calendar is the whole argument.",
+            "url": "https://medievalrhetor.github.io/devices.html#argumentum-ad-novitatem"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Appeal To Consequences",
+            "description": "Believe it because it would be nice if it were true.",
+            "url": "https://medievalrhetor.github.io/devices.html#appeal-to-consequences"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Argumentum Ad Odium",
+            "description": "Make them hate, and no argument is needed.",
+            "url": "https://medievalrhetor.github.io/devices.html#argumentum-ad-odium"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Appeal To Ignorance",
+            "description": "Nobody has disproved it, so it stands.",
+            "url": "https://medievalrhetor.github.io/devices.html#appeal-to-ignorance"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Straw Man",
+            "description": "Beat the copy, dodge the claim.",
+            "url": "https://medievalrhetor.github.io/devices.html#straw-man"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Red Herring",
+            "description": "Drag a dead fish across the trail.",
+            "url": "https://medievalrhetor.github.io/devices.html#red-herring"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Poisoning The Well",
+            "description": "Discredit the source before a word is heard.",
+            "url": "https://medievalrhetor.github.io/devices.html#poisoning-the-well"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Tu Quoque",
+            "description": "You too.",
+            "url": "https://medievalrhetor.github.io/devices.html#tu-quoque"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Bulverism",
+            "description": "Explain the believer, skip the belief.",
+            "url": "https://medievalrhetor.github.io/devices.html#bulverism"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Genetic Fallacy",
+            "description": "Judged by its birthplace, never by its merits.",
+            "url": "https://medievalrhetor.github.io/devices.html#genetic-fallacy"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Circular Reasoning",
+            "description": "The conclusion, wearing the premise's coat.",
+            "url": "https://medievalrhetor.github.io/devices.html#circular-reasoning"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "False Dilemma",
+            "description": "Two doors painted on one wall.",
+            "url": "https://medievalrhetor.github.io/devices.html#false-dilemma"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Slippery Slope",
+            "description": "The first step is sold as the last.",
+            "url": "https://medievalrhetor.github.io/devices.html#slippery-slope"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "False Cause",
+            "description": "After it, therefore because of it.",
+            "url": "https://medievalrhetor.github.io/devices.html#false-cause"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "False Analogy",
+            "description": "Alike to the eye, alike where it counts.",
+            "url": "https://medievalrhetor.github.io/devices.html#false-analogy"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Hasty Generalization",
+            "description": "Two swallows, sold as a summer.",
+            "url": "https://medievalrhetor.github.io/devices.html#hasty-generalization"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Composition And Division",
+            "description": "The parts are true; the whole gets the bill.",
+            "url": "https://medievalrhetor.github.io/devices.html#composition-and-division"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 24,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Equivocation",
+            "description": "One word, two meanings.",
+            "url": "https://medievalrhetor.github.io/devices.html#equivocation"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 25,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Card Stacking",
+            "description": "Every card showing was chosen to show.",
+            "url": "https://medievalrhetor.github.io/devices.html#card-stacking"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 26,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "No True Scotsman",
+            "description": "The definition moves so the claim can't lose.",
+            "url": "https://medievalrhetor.github.io/devices.html#no-true-scotsman"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 27,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Sunk Cost",
+            "description": "We have spent too much to stop now.",
+            "url": "https://medievalrhetor.github.io/devices.html#sunk-cost"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 28,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Loaded Question",
+            "description": "Answer, and you have already confessed.",
+            "url": "https://medievalrhetor.github.io/devices.html#loaded-question"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 29,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Plurium Interrogationum",
+            "description": "One question, secretly two.",
+            "url": "https://medievalrhetor.github.io/devices.html#plurium-interrogationum"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 30,
+          "item": {
+            "@type": "DefinedTerm",
+            "name": "Falsus In Uno",
+            "description": "False in one thing, false in all",
+            "url": "https://medievalrhetor.github.io/devices.html#falsus-in-uno"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a logical fallacy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A logical fallacy is a fault in the reasoning of an argument: the conclusion does not follow from the evidence offered for it. The facts may be true, and the conclusion may even be true — the fallacy is in the join between them, the step that was never actually proved. Naming the fault is the oldest skill in rhetoric: Aristotle catalogued fallacies in the fourth century BCE, and the catalogue has been growing ever since."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is an example of a logical fallacy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The straw man. Restate the opponent's claim weaker than anyone holds it, refute the substitute, and collect the win. Dublin, 1729: Swift's A Modest Proposal argues, in a projector's calm voice, that Ireland's poor should sell their children as food. Generations read it in horror and answered the cannibal. Swift proposed no such thing; he built the effigy so England would have to look at its own policy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the most common logical fallacies?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The ones you will meet every week: the straw man (a weakened copy of a claim, refuted in the original's place), ad hominem (an attack on the person instead of the argument), the false dilemma (two choices offered where more exist), the slippery slope (the first step billed as the last), appeal to ignorance (the absence of disproof, treated as proof), and circular reasoning (the conclusion smuggled into the premises). All six are defined with worked examples in the table above."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a fallacy and a rhetorical device?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A rhetorical device is a technique of persuasion, and it can serve a sound argument as readily as a rotten one: repetition, questions, and comparisons break no rule of logic. A fallacy is a specific failure of reasoning, a step that does not hold. The two families overlap — the straw man is both a device and a fallacy — but the test differs. Ask of a device how it persuades; ask of a fallacy where the proof breaks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you spot a logical fallacy in an argument or debate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ask two questions. What does the evidence actually prove, and what does the argument need it to prove? The gap between the two is where fallacies live. Then check the usual hiding places: was the person answered, or only described? Are the choices on offer the only choices there are? Is the claim being refuted the claim anyone actually made? Is a crowd, a threat, or a feeling doing the work that evidence was supposed to do?"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do logical fallacies persuade?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because each one borrows the shape of a sound argument. A headcount feels like proof, a threat feels like a reason, a moving story feels like evidence, and a conclusion that was assumed at the start arrives feeling earned. Fallacies are also fast: the break takes a sentence to make and a paragraph to expose, so in a live argument the fallacy is usually well ahead of its answer."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <div class="topstrip"><div class="wrap topstrip-inner">
+    <a class="handle" href="index.html">The Medieval Rhetor</a>
+    <nav class="topnav" aria-label="Site">
+      <a href="index.html#point">About</a>
+      <a href="index.html#collections">Collections</a>
+      <a href="https://medievalrhetor.github.io/videos/">Videos</a>
+      <a href="index.html#letter">Newsletter</a>
+      <a href="index.html#games">Games</a>
+      <a href="index.html#follow">Follow</a>
+      <a href="shop.html">The Mercery (My Shop)</a>
+      <a href="devices.html">Rhetorical Devices</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div></div>
+
+  <header class="hero"><div class="wrap">
+    <p class="hero-eyebrow">The Arm Yourself Index</p>
+    <h1 class="display">Examples of Logical Fallacies</h1>
+    <p>A logical fallacy is an argument with a broken step in it: the conclusion does not follow from the evidence, but the break is hidden well enough that the argument feels like proof. Below are <strong>30 logical fallacies with examples</strong> — each one defined in plain words and shown at work in a real moment from history, so you can see exactly where the reasoning gives way.</p>
+    <p>This is the short tour. The <a href="devices.html">complete index of rhetorical devices</a> defines all 311 devices in the Arm Yourself decks, the fallacies among them, each with its own worked example. — <strong>Dr. Steven Sams, The Medieval Rhetor</strong></p>
+  </div></header>
+
+  <main class="wrap">
+    <h2 class="sectionhead">30 logical fallacies, with examples</h2>
+    <p class="sectionintro">Each fallacy below carries its one-line gloss, a plain explanation, and its worked example. Select any fallacy name to read its full entry in the complete index.</p>
+    <div class="tablewrap">
+      <table class="extable">
+        <thead><tr><th>Fallacy</th><th>What it is</th><th>The worked example</th></tr></thead>
+        <tbody>
+        <tr>
+          <td class="dname"><a href="devices.html#ad-verecundiam">Ad Verecundiam</a><br><span class="dgloss">Prestige as proof.</span></td>
+          <td>The appeal to reverence: a claim borrows weight from an authority speaking outside the field where that authority was earned. The fame is real, the expertise is not, and the audience is asked to cash one as the other.</td>
+          <td>In the medieval universities of the Latin West, questions were settled by citing Aristotle on subjects he never studied. His authority in logic was cashed in natural science, medicine, and theology alike, until disputing the citation, not the claim, became the scandal.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#argumentum-ad-hominem">Argumentum Ad Hominem</a><br><span class="dgloss">At the person.</span></td>
+          <td>Attacking the person who made the argument: his character, motives, past. The refutation never arrives, and if the audience convicts the man, his claim is carried out with him, unexamined.</td>
+          <td>Classical Athens: Demosthenes and Aeschines spent speeches on each other instead of the case, mothers, boyhoods, voices, handwriting. Aeschines asked the jury to convict the character.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#argumentum-ad-populum">Argumentum Ad Populum</a><br><span class="dgloss">Crowd as proof.</span></td>
+          <td>Treating headcount as proof: the claim is true, or the cause is just, because of how many people already believe it. Polls quoted like evidence, crowd sizes argued like verdicts. The number persuades; the claim goes unexamined.</td>
+          <td>Cicero argued the gods must exist because every nation on earth believed in them: universal agreement, offered as proof. His name for it was consensus gentium.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#appeal-to-pity">Appeal To Pity</a><br><span class="dgloss">Tears, entered as evidence.</span></td>
+          <td>Argumentum ad misericordiam: pity is asked to do the work of proof. The suffering may be entirely real — that is what gives the move its strength — but a moving story about the accused is no answer to the charge against him.</td>
+          <td>Chicago, 1924. Clarence Darrow spoke for some twelve hours to save Leopold and Loeb, confessed murderers, from hanging — barely touching the crime, dwelling on their youth, their wealth, their twisted minds. The judge spared them both. Pity had out-argued innocence.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#argumentum-ad-baculum">Argumentum Ad Baculum</a><br><span class="dgloss">By threat.</span></td>
+          <td>The appeal to the stick: a threat dressed as a reason. The conclusion carries no evidence, only a consequence, what will happen to you if you refuse it. Fear does the work proof was supposed to do.</td>
+          <td>Melos, 416 BCE. Athens' envoys skip the justice talk with the neutral island: the strong do what they can, the weak suffer what they must, and the fleet is already in the harbor. Athens kills the men and enslaves the rest.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#appeal-to-tradition">Appeal To Tradition</a><br><span class="dgloss">It has always been done this way.</span></td>
+          <td>Justification by age and precedent: a practice is defended by how long it has stood, and the custom itself is the warrant. Rome ran on it as the mos maiorum, the way of the ancestors.</td>
+          <td>In 155 BCE, Athens sent philosophers whose lectures drew Rome's young men, and Cato the Elder pushed the Senate to send them home before Greek argument loosened obedience to the ancestors.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#argumentum-ad-novitatem">Argumentum Ad Novitatem</a><br><span class="dgloss">The calendar is the whole argument.</span></td>
+          <td>Newness as proof, age as refutation: the recent idea wins, the old one is dismissed unanswered, and the claim itself goes unexamined. A birthday is not evidence about whether a thing works.</td>
+          <td>The late Republic ran the charge in reverse: res novae, new things, meant sedition, and a novus homo, or new man, a man with no Senate ancestors. Cicero, a new man from Arpinum, fought that suspicion all his career.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#appeal-to-consequences">Appeal To Consequences</a><br><span class="dgloss">Believe it because it would be nice if it were true.</span></td>
+          <td>Judging truth by payoff, not evidence: welcome outcomes seem true; unbearable ones false. Pascal's Wager gives the form: prudence, not proof.</td>
+          <td>Troy, after ten years of siege. The Greeks leave a wooden horse and sail away. Wanting the war over, the Trojans read it as a gift; Laocoön warns them, and they haul it inside anyway.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#argumentum-ad-odium">Argumentum Ad Odium</a><br><span class="dgloss">Make them hate, and no argument is needed.</span></td>
+          <td>The appeal to hatred: win by making the audience loathe a person or people, so no claim needs arguing. Facts decorate; feeling does the verdict's work.</td>
+          <td>Athens, 427 BCE. Enraged at Mytilene's revolt, the assembly votes all its men dead, and the demagogue Cleon feeds the anger to keep it. Diodotus talks them down next day, a second ship racing the first to stop it.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#appeal-to-ignorance">Appeal To Ignorance</a><br><span class="dgloss">Nobody has disproved it, so it stands.</span></td>
+          <td>Argumentum ad ignorantiam — John Locke's coinage (Essay, 1689). A claim is treated as true because it has not been disproved, or false because it has not been proved. The empty file is entered as evidence.</td>
+          <td>Wheeling, West Virginia, 1950. Senator McCarthy waved a paper he said listed Communists inside the State Department. The list was never produced. Its absence became the proof: of course it was hidden.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#straw-man">Straw Man</a><br><span class="dgloss">Beat the copy, dodge the claim.</span></td>
+          <td>Restate the opponent's claim weaker than anyone holds it, refute the substitute, and collect the win. The original was never touched, but the refutation has its shape, so the room applauds as if it fell.</td>
+          <td>Dublin, 1729. Swift's A Modest Proposal argues, in a projector's calm voice, that Ireland's poor should sell their children as food. Generations read it in horror and answered the cannibal. Swift proposed no such thing; he built the effigy so England would have to look at its own policy.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#red-herring">Red Herring</a><br><span class="dgloss">Drag a dead fish across the trail.</span></td>
+          <td>The deliberate diversion. An arguer losing on the real question drags an irrelevance across the trail, and the audience's attention follows the scent.</td>
+          <td>London, 1807. William Cobbett, furious at newspapers celebrating a false report of Napoleon's defeat, tells how boys train hounds off a hare's scent with a smoked red herring across the trail. The press, he charges, lays the same diversion.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#poisoning-the-well">Poisoning The Well</a><br><span class="dgloss">Discredit the source before a word is heard.</span></td>
+          <td>The preemptive strike on credibility: a charge, true, stretched, or invented, so whatever he says arrives pre-dismissed. The denial sounds like what a tainted speaker would say.</td>
+          <td>London, 1864. Kingsley announced truth 'has never been a virtue with the Roman clergy,' naming Newman its example. Every defense reads as a Jesuit's dodge. Newman answered with the Apologia Pro Vita Sua.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#tu-quoque">Tu Quoque</a><br><span class="dgloss">You too.</span></td>
+          <td>Answering a charge by charging the accuser with the same failing, instead of answering it. The counter-charge may even be true, and the hypocrisy may be real. It still leaves the original charge exactly where it stood.</td>
+          <td>Cold War radio, decades running: whenever the West criticized Soviet camps and purges, Moscow's spokesmen answered with American racism: and you are lynching Negroes. The camps were never denied. They were just never answered.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#bulverism">Bulverism</a><br><span class="dgloss">Explain the believer, skip the belief.</span></td>
+          <td>Lewis named the move: assume him wrong, skip the proof, and explain his psychology instead. 'You only say that because you are prejudiced, or paid, or afraid.' The motive story arrives dressed as refutation. Lewis's rule: show a man wrong first.</td>
+          <td>Oxford, 1941. Lewis invents Ezekiel Bulver, who hears his mother cry, 'You only say that because you are a man,' and his father answer: the founding insight. You do not answer what a person says; you announce what kind of person would say it.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#genetic-fallacy">Genetic Fallacy</a><br><span class="dgloss">Judged by its birthplace, never by its merits.</span></td>
+          <td>The claim is dismissed — or crowned — because of where it came from: the speaker's party, nation, employer, or past. Origin is offered as a verdict, and the argument itself is never opened. A fact does not inherit its messenger's sins.</td>
+          <td>In the Soviet Union, Mendelian genetics was condemned as bourgeois science, and Lysenko's rival doctrine ruled for a generation. The genes were never answered on their merits; their birthplace was the whole case against them, and Soviet biology paid for it.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#circular-reasoning">Circular Reasoning</a><br><span class="dgloss">The conclusion, wearing the premise's coat.</span></td>
+          <td>Petitio principii — begging the question. Aristotle's Prior Analytics names the fault: the conclusion is assumed among the premises, so the argument arrives where it started and calls the trip a proof.</td>
+          <td>Arnauld charged Descartes with the circle: God is proved by clear and distinct ideas, trusted because God guarantees them. Each leg leans on the other. The Cartesian circle is still the fallacy's portrait.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#false-dilemma">False Dilemma</a><br><span class="dgloss">Two doors painted on one wall.</span></td>
+          <td>The question is cut to two answers, one made intolerable, so choosing feels free while the cut does the work. The third door is never mentioned, and the excluded options are the ones that might have won.</td>
+          <td>Athens, 415 BCE. As the fleet readied for Sicily, the choice was framed as conquer or be shamed, and Nicias, the general who opposed the expedition, was voted into co-command of it. No door was marked stay home.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#slippery-slope">Slippery Slope</a><br><span class="dgloss">The first step is sold as the last.</span></td>
+          <td>Grant the first step and you are billed for the catastrophe: permit this, and the rest follows by a slide nobody has to argue link by link. The image of the slope replaces the proof of each step — Aristotle already distrusted long chains of reasoning.</td>
+          <td>Washington, 1954. President Eisenhower warned that losing Indochina would topple country after country 'like a row of dominoes.' No loss was then argued on its merits — the whole row was at stake. The slide carried America toward Vietnam.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#false-cause">False Cause</a><br><span class="dgloss">After it, therefore because of it.</span></td>
+          <td>Post hoc ergo propter hoc: the second event follows the first, so the first is sold as its cause. Sequence is the cheapest evidence there is, and this fallacy spends it as proof. A timeline shows the order of events, never the mechanism.</td>
+          <td>In 1998 a paper in The Lancet reported parents who first noticed autism symptoms after the MMR vaccine — sequence offered as cause. The paper was retracted as fraudulent, its author struck off. But the timing had already convinced millions.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#false-analogy">False Analogy</a><br><span class="dgloss">Alike to the eye, alike where it counts.</span></td>
+          <td>Two cases alike in visible respects are treated as alike in the respect under dispute. The likeness decorates the argument's front; the difference does the damage at the back. An analogy may illustrate a proof, never be one.</td>
+          <td>Margaret Thatcher governed by a kitchen analogy: a good housewife balances her books, so the state must balance its own. But the state issues the currency the housewife must earn. The difference was the economy.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#hasty-generalization">Hasty Generalization</a><br><span class="dgloss">Two swallows, sold as a summer.</span></td>
+          <td>A universal claim carried by a sample too small, too narrow, or too convenient. The jump is the fallacy; the landing is usually prejudice with numbers on it.</td>
+          <td>In 1936 the Literary Digest polled 2.4 million voters and predicted Landon would crush Roosevelt. Its sample came from car and telephone lists in a Depression. Roosevelt carried forty-six states.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#composition-and-division">Composition And Division</a><br><span class="dgloss">The parts are true; the whole gets the bill.</span></td>
+          <td>Aristotle's Sophistical Refutations catalogues the pair: what holds of each part is asserted of the whole (composition), or of the whole, pressed onto each part (division).</td>
+          <td>Keynes named the trap in 1936: saving is prudence for one household, so it must be prudence for a nation. When all save at once, spending collapses — the whole behaving nothing like the part.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#equivocation">Equivocation</a><br><span class="dgloss">One word, two meanings.</span></td>
+          <td>The slide hidden inside a single word. Argue the roomy sense of a term, where your claim is easy, then collect the verdict in the narrow sense, where it binds. The audience hears one word the whole way through, so the swap never shows.</td>
+          <td>Croesus, king of Lydia, asked Delphi whether to attack Persia, and heard that crossing the Halys River would destroy a great empire. He marched, and destroyed one: his own. The words worked either way, which is why they were given.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#card-stacking">Card Stacking</a><br><span class="dgloss">Every card showing was chosen to show.</span></td>
+          <td>Named by the Institute for Propaganda Analysis in 1937: evidence dealt from a stacked deck — every favorable fact displayed, every unfavorable one palmed. Nothing the audience sees is false. The selection is the lie.</td>
+          <td>From 1946, R.J. Reynolds advertised that more doctors smoked Camels than any other cigarette, on surveys of doctors courted with free cigarettes at conventions. The preference was manufactured by the dealing; the cancers never made the advertisement.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#no-true-scotsman">No True Scotsman</a><br><span class="dgloss">The definition moves so the claim can't lose.</span></td>
+          <td>Antony Flew coined the name in 1975. Shown a member who breaks the rule, the arguer revises the rule on the spot: no TRUE member does that. The membership is edited after every defeat.</td>
+          <td>Flew built it from a breakfast boast: no Scotsman puts sugar on his porridge. Shown one who does, the boaster amends — no TRUE Scotsman would. The counterexample is deported, never answered.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#sunk-cost">Sunk Cost</a><br><span class="dgloss">We have spent too much to stop now.</span></td>
+          <td>Justification by past investment. The money, years, or lives already spent are entered as proof the course must continue, as if stopping would waste them twice. What is gone is gone either way; the argument bills the future for the past.</td>
+          <td>Economists named a version of it the Concorde fallacy. Britain and France kept funding the Concorde airliner long after its costs could never be recovered, because each had already spent too much to be the one to stop.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#loaded-question">Loaded Question</a><br><span class="dgloss">Answer, and you have already confessed.</span></td>
+          <td>The complex question: an unproven assumption is packed inside a question, so any direct answer swallows it whole. The charge is never argued or proved — it is smuggled past the guards inside a question mark. Unpack the box before answering.</td>
+          <td>South Carolina, 2000. Voters got calls asking if they would still back John McCain knowing he had fathered an illegitimate Black child. There was no such child — Bridget was adopted from Bangladesh. The question was the smear.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#plurium-interrogationum">Plurium Interrogationum</a><br><span class="dgloss">One question, secretly two.</span></td>
+          <td>Two questions folded into one, one of them never granted. It carries an unproven assumption as luggage: any straight answer checks the bag, and both yes and no concede it. The defense: refuse the fold; drag the hidden part into the open.</td>
+          <td>A man on the stand is asked, 'Have you stopped beating your wife?' Yes confesses the beatings; no confesses they continue. The verdict rode in inside it.</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="devices.html#falsus-in-uno">Falsus In Uno</a><br><span class="dgloss">False in one thing, false in all</span></td>
+          <td>The courtroom rule that a witness caught in one material lie may be distrusted in everything he says. Fair as a warning about credibility. A fallacy when one old lie is treated as proof that every new claim is false.</td>
+          <td>In the courts of the Roman Republic, advocates hunted for the one crack: catch a witness lying about a single material fact, and the jury could throw out his whole testimony, however much of it was true.</td>
+        </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="deckbanner"><strong>The Arm Yourself decks:</strong> every device in this index, as printed cards — for the classroom, the courtroom, and the debate round. Six decks, $24.95 each. <a href="shop.html">See the decks in the shop →</a></p>
+
+    <p class="deckbanner"><strong>Fallacies are one family in a larger index.</strong> See also <a href="rhetorical-devices-examples.html">examples of rhetorical devices</a> — 32 devices from the same index, each defined in plain words with a worked example, plus answers to the questions people ask most.</p>
+
+    <h2 class="sectionhead">Questions about logical fallacies</h2>
+      <article class="device qa">
+        <h3>What is a logical fallacy?</h3>
+        <p>A logical fallacy is a fault in the reasoning of an argument: the conclusion does not follow from the evidence offered for it. The facts may be true, and the conclusion may even be true — the fallacy is in the join between them, the step that was never actually proved. Naming the fault is the oldest skill in rhetoric: Aristotle catalogued fallacies in the fourth century BCE, and the catalogue has been growing ever since.</p>
+      </article>
+      <article class="device qa">
+        <h3>What is an example of a logical fallacy?</h3>
+        <p>The straw man. Restate the opponent's claim weaker than anyone holds it, refute the substitute, and collect the win. Dublin, 1729: Swift's A Modest Proposal argues, in a projector's calm voice, that Ireland's poor should sell their children as food. Generations read it in horror and answered the cannibal. Swift proposed no such thing; he built the effigy so England would have to look at its own policy.</p>
+      </article>
+      <article class="device qa">
+        <h3>What are the most common logical fallacies?</h3>
+        <p>The ones you will meet every week: the straw man (a weakened copy of a claim, refuted in the original's place), ad hominem (an attack on the person instead of the argument), the false dilemma (two choices offered where more exist), the slippery slope (the first step billed as the last), appeal to ignorance (the absence of disproof, treated as proof), and circular reasoning (the conclusion smuggled into the premises). All six are defined with worked examples in the table above.</p>
+      </article>
+      <article class="device qa">
+        <h3>What is the difference between a fallacy and a rhetorical device?</h3>
+        <p>A rhetorical device is a technique of persuasion, and it can serve a sound argument as readily as a rotten one: repetition, questions, and comparisons break no rule of logic. A fallacy is a specific failure of reasoning, a step that does not hold. The two families overlap — the straw man is both a device and a fallacy — but the test differs. Ask of a device how it persuades; ask of a fallacy where the proof breaks.</p>
+      </article>
+      <article class="device qa">
+        <h3>How do you spot a logical fallacy in an argument or debate?</h3>
+        <p>Ask two questions. What does the evidence actually prove, and what does the argument need it to prove? The gap between the two is where fallacies live. Then check the usual hiding places: was the person answered, or only described? Are the choices on offer the only choices there are? Is the claim being refuted the claim anyone actually made? Is a crowd, a threat, or a feeling doing the work that evidence was supposed to do?</p>
+      </article>
+      <article class="device qa">
+        <h3>Why do logical fallacies persuade?</h3>
+        <p>Because each one borrows the shape of a sound argument. A headcount feels like proof, a threat feels like a reason, a moving story feels like evidence, and a conclusion that was assumed at the start arrives feeling earned. Fallacies are also fast: the break takes a sentence to make and a paragraph to expose, so in a live argument the fallacy is usually well ahead of its answer.</p>
+      </article>
+  </main>
+
+  <footer><div class="wrap">
+    <p class="signoff">Historical Rhetoric for Modern Fights. — The Medieval Rhetor</p>
+    <p>The fallacies above are drawn from the <a href="devices.html">complete index</a> of the Arm Yourself card decks, built for teachers, students, and anyone who argues. Read the weekly essay at <a href="https://medievalrhetor.substack.com">The Epistola on Substack</a>, or go back to <a href="index.html">the home page</a>.</p>
+  </div></footer>
+</body>
+</html>
