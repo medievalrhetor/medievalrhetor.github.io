@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Rhetorical Situation: Its Actors, Arrows, and Devices</title>
+<meta name="description" content="Rhetorical situation: the claimant, the accused, the judge, and the audience — who persuades whom, and what the platform changed. The Medieval Rhetor.">
+<link rel="canonical" href="https://medievalrhetor.github.io/rhetorical-situation.html">
+<meta property="og:title" content="The Rhetorical Situation">
+<meta property="og:description" content="Rhetorical situation: the claimant, the accused, the judge, and the audience — who persuades whom, and what the platform changed. The Medieval Rhetor.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://medievalrhetor.github.io/rhetorical-situation.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Rhetorical Situation">
+<meta name="twitter:description" content="Rhetorical situation: the claimant, the accused, the judge, and the audience — who persuades whom, and what the platform changed. The Medieval Rhetor.">
+<link rel="icon" href="data:," />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#112529; --teal-2:#0c1b1f; --ink:#081214; --panel:#162e33; --panel-2:#1a363c;
+    --parchment:#f0e9d0; --parchment-dim:#d8d0b4; --muted:#a8b0a4;
+    --bronze:#b29460; --bronze-bright:#d4af6e; --line:rgba(178,148,96,.32); --line-soft:rgba(240,233,208,.12);
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0; background:var(--ink); color:var(--parchment);
+    font-family:"EB Garamond", Georgia, serif; font-size:19px; line-height:1.6; -webkit-font-smoothing:antialiased}
+  a{color:var(--bronze-bright)}
+  .sans{font-family:"Source Sans 3", system-ui, sans-serif}
+  .wrap{width:min(1120px, calc(100% - 40px)); margin:0 auto}
+  .topstrip{border-bottom:1px solid var(--line-soft); background:rgba(8,18,20,.92); position:sticky; top:0; z-index:20; backdrop-filter:blur(10px)}
+  .topstrip-inner{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 0}
+  .handle{font-family:"Source Sans 3", system-ui, sans-serif; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--bronze-bright); text-decoration:none; font-weight:700; white-space:nowrap}
+  .topnav{display:flex; gap:22px; flex-wrap:wrap; justify-content:flex-end}
+  .topnav a{font-family:"Source Sans 3", system-ui, sans-serif; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--parchment-dim); text-decoration:none; font-weight:600}
+  .topnav a:hover{color:var(--parchment)}
+  .hero{background:radial-gradient(900px 500px at 15% -10%, rgba(178,148,96,.14), transparent 60%), linear-gradient(180deg, var(--teal) 0%, var(--teal-2) 78%, var(--ink) 100%); border-bottom:1px solid var(--line); padding:56px 0 48px}
+  .hero-eyebrow{font-family:"Source Sans 3", system-ui, sans-serif; letter-spacing:.28em; font-size:13px; font-weight:700; text-transform:uppercase; color:var(--bronze-bright); margin:0 0 18px}
+  h1.display{font-family:"Cinzel", serif; font-weight:800; font-size:clamp(36px, 6vw, 64px); line-height:1.02; margin:0 0 18px; color:var(--parchment)}
+  .hero p{max-width:46em; color:var(--parchment-dim); font-size:20px}
+  .hero p strong{color:var(--parchment)}
+  .device{background:var(--panel); border:1px solid var(--line-soft); border-radius:var(--radius); padding:22px 26px; margin:18px 0}
+  .device h3{font-family:"Cinzel", serif; font-size:24px; margin:0 0 8px; color:var(--parchment)}
+  .device p{margin:0 0 12px; color:var(--parchment-dim)}
+  .device p:last-child{margin-bottom:0}
+  .sectionhead{font-family:"Cinzel", serif; font-size:34px; color:var(--bronze-bright); border-bottom:1px solid var(--line); padding-bottom:6px; margin:44px 0 8px}
+  .sectionintro{color:var(--parchment-dim); max-width:46em}
+  .tablewrap{overflow-x:auto; margin:18px 0}
+  table.extable{border-collapse:collapse; width:100%; min-width:760px; background:var(--panel); border:1px solid var(--line-soft); border-radius:var(--radius); overflow:hidden}
+  .extable th{font-family:"Source Sans 3", system-ui, sans-serif; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--bronze); text-align:left; padding:14px 18px; border-bottom:1px solid var(--line); background:var(--panel-2)}
+  .extable td{padding:16px 18px; border-bottom:1px solid var(--line-soft); vertical-align:top; color:var(--parchment-dim); font-size:18px}
+  .extable tr:last-child td{border-bottom:none}
+  .extable td.dname{white-space:nowrap}
+  .extable td.dname a{font-family:"Cinzel", serif; font-size:20px; color:var(--parchment); text-decoration:none}
+  .extable td.dname a:hover{color:var(--bronze-bright)}
+  .dgloss{font-style:italic; font-size:16px; color:var(--bronze-bright); white-space:normal}
+  .deckbanner{margin:22px 0 0; background:var(--panel); border:1px solid var(--line); border-radius:var(--radius);
+    padding:13px 20px; font-family:"Source Sans 3", system-ui, sans-serif; font-size:16.5px; line-height:1.45; color:var(--parchment-dim)}
+  .deckbanner strong{color:var(--parchment)}
+  .deckbanner a{font-weight:700; white-space:nowrap}
+  footer{border-top:1px solid var(--line); margin-top:56px; padding:30px 0 44px; color:var(--muted); font-size:17px}
+  footer .signoff{color:var(--parchment-dim); font-style:italic}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://medievalrhetor.github.io/rhetorical-situation.html#article",
+      "headline": "The Rhetorical Situation: Its Actors, Arrows, and Devices",
+      "description": "Rhetorical situation: the claimant, the accused, the judge, and the audience — who persuades whom, and what the platform changed. The Medieval Rhetor.",
+      "url": "https://medievalrhetor.github.io/rhetorical-situation.html",
+      "author": {
+        "@id": "https://medievalrhetor.github.io/#steven-sams"
+      },
+      "publisher": {
+        "@id": "https://medievalrhetor.github.io/#organization"
+      },
+      "about": {
+        "@id": "https://medievalrhetor.github.io/rhetorical-situation.html"
+      }
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://medievalrhetor.github.io/rhetorical-situation.html",
+      "name": "The Rhetorical Situation — Actors and Terms",
+      "url": "https://medievalrhetor.github.io/rhetorical-situation.html",
+      "description": "The Medieval Rhetor's framework of the rhetorical situation: the actors who persuade and are persuaded, the arrows devices run along, and the terms for reading an argument by who is working on whom, by Dr. Steven Sams.",
+      "hasDefinedTerm": [
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://medievalrhetor.github.io/rhetorical-situation.html#rhetorical-situation",
+          "name": "Rhetorical Situation",
+          "description": "The shape of a persuasive occasion: who is pressing a case, who it is pressed against, who decides, and who is watching. One way of looking at most arguments — name the actors, and the devices at work become easier to locate.",
+          "url": "https://medievalrhetor.github.io/rhetorical-situation.html#rhetorical-situation",
+          "inDefinedTermSet": "https://medievalrhetor.github.io/rhetorical-situation.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://medievalrhetor.github.io/rhetorical-situation.html#claimant",
+          "name": "Claimant",
+          "description": "The actor who makes the case: the one pressing a claim on the accused, the judge, the audience, or himself. The part comes from the courtroom, where the claimant is the accuser, but it is cast in most disputes.",
+          "url": "https://medievalrhetor.github.io/rhetorical-situation.html#claimant",
+          "inDefinedTermSet": "https://medievalrhetor.github.io/rhetorical-situation.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://medievalrhetor.github.io/rhetorical-situation.html#accused",
+          "name": "Accused",
+          "description": "The actor the case is made against: the one who must answer it. The accused generally argues back, and persuades in his own right.",
+          "url": "https://medievalrhetor.github.io/rhetorical-situation.html#accused",
+          "inDefinedTermSet": "https://medievalrhetor.github.io/rhetorical-situation.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://medievalrhetor.github.io/rhetorical-situation.html#judge",
+          "name": "Judge (rhetorical)",
+          "description": "The actor who decides: the one whose ruling settles the question at hand — a magistrate, a jury, an editor, a committee, whoever holds the decision. Some situations have no judge at all.",
+          "url": "https://medievalrhetor.github.io/rhetorical-situation.html#judge",
+          "inDefinedTermSet": "https://medievalrhetor.github.io/rhetorical-situation.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://medievalrhetor.github.io/rhetorical-situation.html#audience",
+          "name": "Audience (rhetorical)",
+          "description": "Everyone watching: the hearers who hold no decision but whose reaction — applause, silence, ridicule, belief — pressures every other actor. In the classical courtroom the audience mostly watched; in modern situations it generally talks back.",
+          "url": "https://medievalrhetor.github.io/rhetorical-situation.html#audience",
+          "inDefinedTermSet": "https://medievalrhetor.github.io/rhetorical-situation.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://medievalrhetor.github.io/rhetorical-situation.html#platform",
+          "name": "Platform (rhetorical)",
+          "description": "In digital situations, the system that distributes speech: the feed and its ranking, which decide who gets heard before any judge or audience weighs in. A quasi-actor that exercises the judge-function of reach in advance of any hearing.",
+          "url": "https://medievalrhetor.github.io/rhetorical-situation.html#platform",
+          "inDefinedTermSet": "https://medievalrhetor.github.io/rhetorical-situation.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://medievalrhetor.github.io/rhetorical-situation.html#rhetorical-device",
+          "name": "Rhetorical Device",
+          "description": "A named, repeatable way of arguing or of wording an argument: a pattern a persuader uses on a mind, which can be recognized, named, and taught. Each device runs along an arrow, from the actor who uses it to the actor it works on; change the target and the device changes.",
+          "url": "https://medievalrhetor.github.io/rhetorical-situation.html#rhetorical-device",
+          "inDefinedTermSet": "https://medievalrhetor.github.io/rhetorical-situation.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://medievalrhetor.github.io/rhetorical-situation.html#self-persuasion",
+          "name": "Self-Persuasion",
+          "description": "Persuasion an actor directs at himself: the claimant deliberating over his case, the accused coming to believe the charge, the judge settling his own doubts. Perelman called it self-deliberation — agreement with oneself as a particular case of agreement with others.",
+          "url": "https://medievalrhetor.github.io/rhetorical-situation.html#self-persuasion",
+          "inDefinedTermSet": "https://medievalrhetor.github.io/rhetorical-situation.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://medievalrhetor.github.io/rhetorical-situation.html#strategy",
+          "name": "Strategy (rhetorical device class)",
+          "description": "A rhetorical device that does argumentative work on its own: it chooses the ground of a dispute, changes the question being decided, moves the decision to another forum, or reframes what the case is about. Performed alone, a strategy still argues.",
+          "url": "https://medievalrhetor.github.io/rhetorical-situation.html#strategy",
+          "inDefinedTermSet": "https://medievalrhetor.github.io/rhetorical-situation.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://medievalrhetor.github.io/rhetorical-situation.html#modifier",
+          "name": "Modifier (rhetorical device class)",
+          "description": "A rhetorical device that heightens a strategy it rides on: a figure of speech or delivery amplifier that sharpens an argument without making one. Performed alone, a modifier generally argues nothing; it takes the arrow of whatever strategy carries it.",
+          "url": "https://medievalrhetor.github.io/rhetorical-situation.html#modifier",
+          "inDefinedTermSet": "https://medievalrhetor.github.io/rhetorical-situation.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a rhetorical situation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A rhetorical situation is the shape of a persuasive occasion: someone pressing a case, someone the case is pressed against, someone who decides, and everyone else watching. The framework on this page names those parts the claimant, the accused, the judge, and the audience, and locates persuasion in the arrows between them — who is working on whom, including each actor on himself. It is one way of looking at most arguments: name the actors, and the devices at work become easier to find."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who are the actors in a rhetorical situation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Generally four. The claimant makes the case. The accused is the one the case is made against, and usually argues back. The judge is the one who decides, whoever holds the ruling. The audience is everyone watching, whose reaction pressures all the others. Digital situations add a fifth quasi-actor, the platform, which rules on reach before anyone is heard. Some situations leave a seat empty, and some actors fill two seats at once."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between the judge and the audience?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The judge decides; the audience watches. The judge's ruling settles the question — a verdict, a contract, an acceptance — while the audience holds no ruling, only reaction: applause, silence, ridicule, belief. A publicized trial separates them cleanly, since the jury decides while the public watches, and the two verdicts can differ. Arguing to the audience when the judge decides is the classic wasted arrow."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is self-persuasion in rhetoric?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Self-persuasion is persuasion an actor directs at himself: the claimant talking himself into his case, the judge settling his own doubts, the accused coming to believe the charge against him. Perelman and Olbrechts-Tyteca call it self-deliberation, and treat agreement with oneself as a particular case of agreement with others. On the framework's chart it is drawn as the arrows that loop back to the actor they start from."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the platform change the rhetorical situation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The platform — the feed and its ranking system — decides who gets heard before any judge or audience weighs in, exercising the judge-function of distribution in advance of any hearing. It merges a speaker's separate audiences into one room, rewards whatever holds attention, and turns the audience from watchers into arguers who answer back in public. The classical situation had no such actor, because distribution used to be a condition of speech rather than a participant in it."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <div class="topstrip"><div class="wrap topstrip-inner">
+    <a class="handle" href="index.html">The Medieval Rhetor</a>
+    <nav class="topnav" aria-label="Site">
+      <a href="index.html#point">About</a>
+      <a href="index.html#collections">Collections</a>
+      <a href="https://medievalrhetor.github.io/videos/">Videos</a>
+      <a href="index.html#letter">Newsletter</a>
+      <a href="index.html#games">Games</a>
+      <a href="index.html#follow">Follow</a>
+      <a href="shop.html">The Mercery (My Shop)</a>
+      <a href="devices.html">Rhetorical Devices</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div></div>
+
+  <header class="hero"><div class="wrap">
+    <p class="hero-eyebrow">The Framework</p>
+    <h1 class="display">The Rhetorical Situation</h1>
+    <p>Most arguments, looked at closely, have a shape. Someone presses a case, on someone, before someone, while everyone else watches. The <strong>claimant</strong> makes the case; the <strong>accused</strong> answers it; the <strong>judge</strong> decides; the <strong>audience</strong> watches, and its watching presses on all the rest. That arrangement — who is persuading whom, and in which direction — is the rhetorical situation, and its shape decides which devices can work in it.</p>
+    <p>This page is the map. The working parts are in the <a href="devices.html">complete index of rhetorical devices</a>, and the framework below is one way of locating each of them: name the actor a device starts from and the mind it works on, and you have placed it. — <strong>Dr. Steven Sams, The Medieval Rhetor</strong></p>
+  </div></header>
+
+  <main class="wrap">
+    <section id="rhetorical-situation">
+    <h2 class="sectionhead">The four possible actors</h2>
+    <p class="sectionintro">Four actors appear in most rhetorical situations, under many names. The courtroom gives the oldest cast: the accuser, the accused, the judge, the bystanders. A debate, a negotiation, a family quarrel, and a comment thread generally cast the same four parts with different people in them — when all four parts are cast at all.</p>
+    <div class="tablewrap">
+      <table class="extable">
+        <thead><tr><th>Actor</th><th>What it is</th><th>The question it answers</th><th>In everyday words</th></tr></thead>
+        <tbody>
+        <tr>
+          <td class="dname"><a href="#claimant">Claimant</a><br><span class="dgloss">The one making the case.</span></td>
+          <td>The one pressing a claim — on the accused, on the judge, on the audience, or on himself.</td>
+          <td>What is being asked, and by whom?</td>
+          <td>The persuader</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="#accused">Accused</a><br><span class="dgloss">The one the case is made against.</span></td>
+          <td>The one who must answer the case, and who generally argues back in his own right.</td>
+          <td>What must be answered?</td>
+          <td>The opponent</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="#judge">Judge</a><br><span class="dgloss">The one who decides.</span></td>
+          <td>Whoever holds the ruling that settles the question: a magistrate, a jury, an editor, a committee.</td>
+          <td>Who settles this?</td>
+          <td>Whoever decides</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="#audience">Audience</a><br><span class="dgloss">Everyone watching.</span></td>
+          <td>Everyone watching: no ruling to give, but a reaction every other actor can feel.</td>
+          <td>Who is watching, and what do they make of it?</td>
+          <td>The crowd</td>
+        </tr>
+        </tbody>
+      </table>
+    </div>
+
+      <article class="device" id="claimant">
+        <h3>The claimant: the one making the case</h3>
+        <p>The claimant is whoever presses the case: the prosecutor in a courtroom, the advocate before a committee, the colleague arguing for the budget, the poster with a point to land. The name comes from the courtroom, where the claimant is the accuser — the Greek <em>kategoros</em> — but the part is older than any court and wider than any trial.</p>
+        <p>The claimant holds the initiative. He chooses the ground, the order of business, and the terms in which the case will first be heard, and his devices run outward in several directions at once: at the accused, to damage the answer before it is given; at the judge, to win the ruling; at the audience, to win the room; and inward, at himself, while he is still talking himself into the case.</p>
+        <p>Worked example: a prosecutor opens a trial by telling the jury a story — means, motive, opportunity — in which the known facts each have their place and the defendant stands at the center. The story is aimed past the defendant, who has heard it all before, at the people who will decide. Printed in the newspaper the next morning, the same opening runs on a second arrow, at the audience outside, whose verdict the court cannot use and cannot ignore.</p>
+      </article>
+      <article class="device" id="accused">
+        <h3>The accused: the one the case is made against</h3>
+        <p>The accused is whoever the case lands on: the defendant, the official under fire, the friend whose account of the evening is being checked. The part sounds passive. It is not. The accused is a persuader with the harder brief, arguing uphill against a case that has already been framed by somebody else.</p>
+        <p>His answers run in kind. He answers the charge on its facts. He charges the charger, turning the arrow around. He confesses so completely that nothing is left to prove. Or he refuses the forum itself: <a href="devices.html#translatio">translatio</a>, the objection that this judge, this court, this proceeding has no standing to hear the case — nearly the only classical device that fires at the bench rather than addressing it.</p>
+        <p>Worked example: Joan of Arc at Rouen in 1431, on trial for heresy before a court arranged to convict her, answered questions built to trap her with challenges to the court's own authority to ask them. Her answers were aimed at the judges in the room. They have been persuading audiences ever since: the accused's arrows run at the judge and over his head at the same time.</p>
+      </article>
+      <article class="device" id="judge">
+        <h3>The judge: the one who decides</h3>
+        <p>The judge is whoever holds the decision: a magistrate, a jury, an editor with a manuscript, a committee with a budget, a panel with one job to fill. The judge is not the audience with a better seat. His ruling settles something — a verdict, a contract, a publication — and most persuasion in the situation is finally aimed at that ruling, or routed around it.</p>
+        <p>A publicized trial shows the split plainly. The jury holds the judge's part; the public holds the audience's; counsel runs two rhetorics at once, one for the box and one for the cameras, and the two verdicts, the jury's and the crowd's, can come back different. Arguing to the crowd when the jury decides is the classic wasted arrow.</p>
+        <p>The judge persuades, too. He persuades the room that the ruling was fair, the accused that it was lawful, and himself, beforehand, that his doubts are settled. A ruling nobody believes in is a decision that has to be argued all over again, forever.</p>
+      </article>
+      <article class="device" id="audience">
+        <h3>The audience: everyone watching</h3>
+        <p>The audience is everyone watching: the crowd in the gallery, the readers of the coverage, the followers in the replies. It holds no ruling. What it holds is reaction — applause, silence, ridicule, belief — and every other actor in the situation can feel that reaction and adjusts to it.</p>
+        <p>In the classical courtroom the audience mostly watched, and its arrows were few and weak: a murmur, a reputation made or lost. Online, the audience talks back, in writing, in public, at scale. It finishes a speaker's sentences against him, quotes his words back stripped of their setting, and leans on the judge in the open. The crowd is no longer only a seat in the situation. It is a persuader in it.</p>
+        <p>Its oldest instrument is the missing step of the <a href="devices.html#enthymeme">enthymeme</a>: leave one premise of an argument unsaid, and the audience supplies it — and a conclusion hearers reach themselves is one they hold as their own. The same openness, in a hostile room, is an invitation. The step the audience supplies may be the one that convicts the speaker.</p>
+      </article>
+    </section>
+
+    <h2 class="sectionhead">Every actor argues with himself</h2>
+    <p class="sectionintro">Persuasion in the situation does not only run between the actors. Each of them is also at work on himself, and those inward arrows are drawn on the chart as loops.</p>
+      <article class="device" id="self-persuasion">
+        <h3>Self-persuasion: the arrows that loop back</h3>
+        <p>The claimant talks himself into the case before he makes it, testing his arguments on the first audience he has. The judge settles his own doubts before he settles anyone's question. The accused may come to believe the charge — a confession the confessor himself believes is the accused's inward arrow, completed. Even the audience argues with itself about what it has just watched.</p>
+        <p><em>The New Rhetoric</em> of Chaïm Perelman and Lucie Olbrechts-Tyteca gives this its charter. Deliberating, they argue, is argumentation addressed to oneself: agreement with oneself is merely a particular case of agreement with others, and the rhetor is in a better position than anyone else to test the value of his own arguments. Self-persuasion is not the absence of rhetoric. It is rhetoric with an audience of one.</p>
+        <p>These are the arrows that loop back to the actor they start from. They are easy to miss, because they leave no transcript. But a good share of what looks like thinking, in a dispute, is one of the four actors running devices on himself.</p>
+      </article>
+
+    <h2 class="sectionhead">Devices run on arrows</h2>
+    <p class="sectionintro">A device is located by its arrow: who uses it, and whose mind it works on. Change the target, and the device changes — the same words are one device aimed at a judge and another aimed at a crowd.</p>
+      <article class="device" id="rhetorical-device">
+        <h3>Rhetorical devices: named ways of arguing</h3>
+        <p>A rhetorical device is a named, repeatable way of arguing, or of wording an argument: a pattern a persuader uses on a mind, which can be recognized, named, and taught. The <a href="devices.html">complete index</a> defines the devices one by one, each with a worked example. The framework places each device on an arrow — and the placement is most of the analysis.</p>
+        <p>Some placements are famous. <a href="devices.html#translatio">Translatio</a> runs at the judge: not at his opinion of the facts, but at his right to sit. The <a href="devices.html#enthymeme">enthymeme</a> runs at the audience: it leaves a step unsaid and lets the hearers complete it. <a href="devices.html#identification">Identification</a>, Kenneth Burke's great correction to the claimant's arrow, works by dissolving the boundary the arrow crosses: you persuade a man only insofar as you can talk his language, so the claimant merges with the audience before he argues with it.</p>
+      </article>
+      <article class="device" id="strategy">
+        <h3>Strategies: devices that do the arguing</h3>
+        <p>Devices are not all the same weight. A strategy is a device that does argumentative work by itself: it chooses the ground of the dispute, changes the question being decided, moves the decision to another forum, or reframes what the case is about. Performed alone, with no ornament on it, a strategy still argues.</p>
+        <p>The split is ancient. Quintilian already sets figures of thought, which argue, against figures of speech, which dress an argument. The strategy class is the modern name for the first of those: the devices a reader of the chart should learn to spot first, because they decide where the fight happens.</p>
+      </article>
+      <article class="device" id="modifier">
+        <h3>Modifiers: devices that heighten</h3>
+        <p>A modifier heightens a strategy it rides on: the repeated opening word, the rising three-part list, the scene set vividly before the hearers' eyes. Performed alone, a modifier argues nothing at all. Attached to a strategy, it sharpens the strategy's edge and fixes the argument in memory.</p>
+        <p>On the chart, a modifier has no arrow of its own. It takes the arrow of whatever strategy carries it — which is why the heighteners are always found gathered wherever the strategies are thickest, riding along.</p>
+      </article>
+
+    <h2 class="sectionhead">The digital situation: a fifth actor</h2>
+    <p class="sectionintro">The classical chart needed no distributor, because distribution was a condition of speech — a hall, a manuscript, a herald. Online, distribution is a participant.</p>
+      <article class="device" id="platform">
+        <h3>The platform: the judge of reach</h3>
+        <p>The platform — the feed, the ranking system, the recommendation engine — is a quasi-actor the older situations never had to cast. Before any judge hears a case or any audience watches it, the platform has already ruled on the prior question: whether the case will be heard at all, and by how many.</p>
+        <p>It exercises the judge-function of distribution in advance of any hearing, and it is not neutral plumbing. It rewards whatever holds attention, and outrage holds attention, which is the machinery under <a href="devices.html#outrage-bait">outrage bait</a>. It merges every audience a speaker has into one room, so a remark fitted for friends lands in front of strangers, employers, and opponents at once. And it can make a witness of a bystander, setting atrocity beside breakfast in a stranger's feed until watching itself feels like a duty and a wound.</p>
+        <p>The platform persuades no one of anything. It pressures everyone. Claimants learn to aim devices at it — the opening seconds built to stop a scroll, the title built for a search box — because its ruling comes first and gates all the others.</p>
+      </article>
+
+    <h2 class="sectionhead">The gaps are part of the map</h2>
+    <p class="sectionintro">The chart is a template, not a checklist, and real situations fill it unevenly. Some situations have no judge at all: a negotiation, two friends arguing on a porch, a sermon to the already converted — persuasion with nobody empowered to settle it, where the audience's reaction is the only verdict going. Some seats are doubled: the applauding crowd at a prize-giving is audience and judge in one body, its applause the ruling itself. Some arrows, in some situations, may barely exist — the accused's persuasion of himself, for instance, generally speaks in the accuser's own borrowed words, an argument with no surface of its own, the way an ellipsis in a sentence leaves its meaning understood but unspoken. And the cast itself is provisional. These are four possible actors, one way of looking at it, and closer looking may find more.</p>
+
+    <h2 class="sectionhead">The framework together</h2>
+    <p class="sectionintro">Used as a reading tool, the framework asks three questions of a speech, a post, or an editorial. Who is pressing the case, and who is it pressed against? Who actually decides — and is the argument aimed at them, or at the crowd? And which arrows are really in use, including the ones that loop back, and the platform's ruling that came before all of them?</p>
+    <p class="sectionintro">Naming the device is the second step: the <a href="devices.html">index</a> gives each device its definition and its worked example. Naming its arrow is the first step, and it is the step the classroom triangle — speaker, audience, subject, three corners and no arrows at all — leaves out.</p>
+
+    <p class="deckbanner"><strong>The Arm Yourself decks:</strong> every device in this index, as printed cards — for the classroom, the courtroom, and the debate round. Six decks, $24.95 each. <a href="shop.html">See the decks in the shop →</a></p>
+
+    <p class="deckbanner"><strong>The rhetorical situation is the stage; the appeals are the weather on it.</strong> See also <a href="ethos-pathos-logos-examples.html">ethos, pathos, and logos</a> — the three appeals every actor argues through, each defined in plain words with a worked example — <a href="rhetorical-devices-examples.html">examples of rhetorical devices</a> — devices from the same index, each defined in plain words with a worked example — <a href="logical-fallacies-examples.html">logical fallacies with examples</a> — fallacies from the same index, each defined in plain words with a worked example — and <a href="literary-devices-examples.html">literary devices with examples</a> — devices from the same index, each defined in plain words with a worked example, plus answers to the questions people ask most.</p>
+
+    <h2 class="sectionhead">Questions about the rhetorical situation</h2>
+      <article class="device qa">
+        <h3>What is a rhetorical situation?</h3>
+        <p>A rhetorical situation is the shape of a persuasive occasion: someone pressing a case, someone the case is pressed against, someone who decides, and everyone else watching. The framework on this page names those parts the claimant, the accused, the judge, and the audience, and locates persuasion in the arrows between them — who is working on whom, including each actor on himself. It is one way of looking at most arguments: name the actors, and the devices at work become easier to find.</p>
+      </article>
+      <article class="device qa">
+        <h3>Who are the actors in a rhetorical situation?</h3>
+        <p>Generally four. The claimant makes the case. The accused is the one the case is made against, and usually argues back. The judge is the one who decides, whoever holds the ruling. The audience is everyone watching, whose reaction pressures all the others. Digital situations add a fifth quasi-actor, the platform, which rules on reach before anyone is heard. Some situations leave a seat empty, and some actors fill two seats at once.</p>
+      </article>
+      <article class="device qa">
+        <h3>What is the difference between the judge and the audience?</h3>
+        <p>The judge decides; the audience watches. The judge's ruling settles the question — a verdict, a contract, an acceptance — while the audience holds no ruling, only reaction: applause, silence, ridicule, belief. A publicized trial separates them cleanly, since the jury decides while the public watches, and the two verdicts can differ. Arguing to the audience when the judge decides is the classic wasted arrow.</p>
+      </article>
+      <article class="device qa">
+        <h3>What is self-persuasion in rhetoric?</h3>
+        <p>Self-persuasion is persuasion an actor directs at himself: the claimant talking himself into his case, the judge settling his own doubts, the accused coming to believe the charge against him. Perelman and Olbrechts-Tyteca call it self-deliberation, and treat agreement with oneself as a particular case of agreement with others. On the framework's chart it is drawn as the arrows that loop back to the actor they start from.</p>
+      </article>
+      <article class="device qa">
+        <h3>How does the platform change the rhetorical situation?</h3>
+        <p>The platform — the feed and its ranking system — decides who gets heard before any judge or audience weighs in, exercising the judge-function of distribution in advance of any hearing. It merges a speaker's separate audiences into one room, rewards whatever holds attention, and turns the audience from watchers into arguers who answer back in public. The classical situation had no such actor, because distribution used to be a condition of speech rather than a participant in it.</p>
+      </article>
+  </main>
+
+  <footer><div class="wrap">
+    <p class="signoff">Historical Rhetoric for Modern Fights. — The Medieval Rhetor</p>
+    <p>The rhetorical situation frames every entry in the <a href="devices.html">complete index</a> of the Arm Yourself card decks, built for teachers, students, and anyone who argues. Read the weekly essay at <a href="https://medievalrhetor.substack.com">The Epistola on Substack</a>, or go back to <a href="index.html">the home page</a>.</p>
+  </div></footer>
+</body>
+</html>
