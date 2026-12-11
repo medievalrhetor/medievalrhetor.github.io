@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Is Rhetoric? Five Answers, Twenty-Four Centuries</title>
+<meta name="description" content="What is rhetoric? Five answers across twenty-four centuries, from Aristotle to the machinery of ought — plus how rhetoric was taught.">
+<link rel="canonical" href="https://medievalrhetor.github.io/what-is-rhetoric.html">
+<meta property="og:title" content="What Is Rhetoric?">
+<meta property="og:description" content="What is rhetoric? Five answers across twenty-four centuries, from Aristotle to the machinery of ought — plus how rhetoric was taught.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://medievalrhetor.github.io/what-is-rhetoric.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What Is Rhetoric?">
+<meta name="twitter:description" content="What is rhetoric? Five answers across twenty-four centuries, from Aristotle to the machinery of ought — plus how rhetoric was taught.">
+<link rel="icon" href="data:," />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#112529; --teal-2:#0c1b1f; --ink:#081214; --panel:#162e33; --panel-2:#1a363c;
+    --parchment:#f0e9d0; --parchment-dim:#d8d0b4; --muted:#a8b0a4;
+    --bronze:#b29460; --bronze-bright:#d4af6e; --line:rgba(178,148,96,.32); --line-soft:rgba(240,233,208,.12);
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0; background:var(--ink); color:var(--parchment);
+    font-family:"EB Garamond", Georgia, serif; font-size:19px; line-height:1.6; -webkit-font-smoothing:antialiased}
+  a{color:var(--bronze-bright)}
+  .sans{font-family:"Source Sans 3", system-ui, sans-serif}
+  .wrap{width:min(1120px, calc(100% - 40px)); margin:0 auto}
+  .topstrip{border-bottom:1px solid var(--line-soft); background:rgba(8,18,20,.92); position:sticky; top:0; z-index:20; backdrop-filter:blur(10px)}
+  .topstrip-inner{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 0}
+  .handle{font-family:"Source Sans 3", system-ui, sans-serif; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--bronze-bright); text-decoration:none; font-weight:700; white-space:nowrap}
+  .topnav{display:flex; gap:22px; flex-wrap:wrap; justify-content:flex-end}
+  .topnav a{font-family:"Source Sans 3", system-ui, sans-serif; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--parchment-dim); text-decoration:none; font-weight:600}
+  .topnav a:hover{color:var(--parchment)}
+  .hero{background:radial-gradient(900px 500px at 15% -10%, rgba(178,148,96,.14), transparent 60%), linear-gradient(180deg, var(--teal) 0%, var(--teal-2) 78%, var(--ink) 100%); border-bottom:1px solid var(--line); padding:56px 0 48px}
+  .hero-eyebrow{font-family:"Source Sans 3", system-ui, sans-serif; letter-spacing:.28em; font-size:13px; font-weight:700; text-transform:uppercase; color:var(--bronze-bright); margin:0 0 18px}
+  h1.display{font-family:"Cinzel", serif; font-weight:800; font-size:clamp(36px, 6vw, 64px); line-height:1.02; margin:0 0 18px; color:var(--parchment)}
+  .hero p{max-width:46em; color:var(--parchment-dim); font-size:20px}
+  .hero p strong{color:var(--parchment)}
+  .device{background:var(--panel); border:1px solid var(--line-soft); border-radius:var(--radius); padding:22px 26px; margin:18px 0}
+  .device h3{font-family:"Cinzel", serif; font-size:24px; margin:0 0 8px; color:var(--parchment)}
+  .device p{margin:0 0 12px; color:var(--parchment-dim)}
+  .device p:last-child{margin-bottom:0}
+  .sectionhead{font-family:"Cinzel", serif; font-size:34px; color:var(--bronze-bright); border-bottom:1px solid var(--line); padding-bottom:6px; margin:44px 0 8px}
+  .sectionintro{color:var(--parchment-dim); max-width:46em}
+  .tablewrap{overflow-x:auto; margin:18px 0}
+  table.extable{border-collapse:collapse; width:100%; min-width:760px; background:var(--panel); border:1px solid var(--line-soft); border-radius:var(--radius); overflow:hidden}
+  .extable th{font-family:"Source Sans 3", system-ui, sans-serif; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--bronze); text-align:left; padding:14px 18px; border-bottom:1px solid var(--line); background:var(--panel-2)}
+  .extable td{padding:16px 18px; border-bottom:1px solid var(--line-soft); vertical-align:top; color:var(--parchment-dim); font-size:18px}
+  .extable tr:last-child td{border-bottom:none}
+  .extable td.dname{white-space:nowrap}
+  .extable td.dname a{font-family:"Cinzel", serif; font-size:20px; color:var(--parchment); text-decoration:none}
+  .extable td.dname a:hover{color:var(--bronze-bright)}
+  .dgloss{font-style:italic; font-size:16px; color:var(--bronze-bright); white-space:normal}
+  .deckbanner{margin:22px 0 0; background:var(--panel); border:1px solid var(--line); border-radius:var(--radius);
+    padding:13px 20px; font-family:"Source Sans 3", system-ui, sans-serif; font-size:16.5px; line-height:1.45; color:var(--parchment-dim)}
+  .deckbanner strong{color:var(--parchment)}
+  .deckbanner a{font-weight:700; white-space:nowrap}
+  footer{border-top:1px solid var(--line); margin-top:56px; padding:30px 0 44px; color:var(--muted); font-size:17px}
+  footer .signoff{color:var(--parchment-dim); font-style:italic}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://medievalrhetor.github.io/what-is-rhetoric.html#article",
+      "headline": "What Is Rhetoric? Five Answers, Twenty-Four Centuries",
+      "description": "What is rhetoric? Five answers across twenty-four centuries, from Aristotle to the machinery of ought — plus how rhetoric was taught.",
+      "url": "https://medievalrhetor.github.io/what-is-rhetoric.html",
+      "author": {
+        "@id": "https://medievalrhetor.github.io/#steven-sams"
+      },
+      "publisher": {
+        "@id": "https://medievalrhetor.github.io/#organization"
+      },
+      "about": {
+        "@id": "https://medievalrhetor.github.io/what-is-rhetoric.html"
+      }
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://medievalrhetor.github.io/what-is-rhetoric.html",
+      "name": "What Is Rhetoric? — Definitions and Terms",
+      "url": "https://medievalrhetor.github.io/what-is-rhetoric.html",
+      "description": "Five answers to the question what is rhetoric, from Aristotle to the machinery of ought, and the terms for thirteen turns in how rhetoric was taught, by Dr. Steven Sams, The Medieval Rhetor.",
+      "hasDefinedTerm": [
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://medievalrhetor.github.io/what-is-rhetoric.html#rhetoric",
+          "name": "Rhetoric",
+          "description": "The art of persuasion, studied for twenty-four centuries: the available means of persuasion in any given case, the science of speaking well, the study of misunderstanding and its remedies, language used to induce cooperation — and speech and writing that prescribes or proscribes behavior.",
+          "url": "https://medievalrhetor.github.io/what-is-rhetoric.html#rhetoric",
+          "inDefinedTermSet": "https://medievalrhetor.github.io/what-is-rhetoric.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://medievalrhetor.github.io/what-is-rhetoric.html#machinery-of-ought",
+          "name": "The Machinery of Ought",
+          "description": "Rhetoric as speech and writing that prescribes or proscribes behavior: the machinery of ought. Commands, bans, permissions, and exemptions — the parts of an ought, taken apart.",
+          "url": "https://medievalrhetor.github.io/what-is-rhetoric.html#machinery-of-ought",
+          "inDefinedTermSet": "https://medievalrhetor.github.io/what-is-rhetoric.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://medievalrhetor.github.io/what-is-rhetoric.html#trivium",
+          "name": "Trivium",
+          "description": "The medieval school ladder of grammar, dialectic, and rhetoric, codified in the 5th to 7th centuries: the three arts every educated person was expected to learn, in order.",
+          "url": "https://medievalrhetor.github.io/what-is-rhetoric.html#trivium",
+          "inDefinedTermSet": "https://medievalrhetor.github.io/what-is-rhetoric.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://medievalrhetor.github.io/what-is-rhetoric.html#ars-dictaminis",
+          "name": "Ars Dictaminis",
+          "description": "The medieval art of letter-writing, taught at Bologna from around 1087: one of the trades rhetoric split into when it left the lecture hall for the chancery.",
+          "url": "https://medievalrhetor.github.io/what-is-rhetoric.html#ars-dictaminis",
+          "inDefinedTermSet": "https://medievalrhetor.github.io/what-is-rhetoric.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://medievalrhetor.github.io/what-is-rhetoric.html#ars-praedicandi",
+          "name": "Ars Praedicandi",
+          "description": "The medieval art of preaching: the other trade rhetoric split into from around 1087, when the pulpit replaced the lecture hall as rhetoric's classroom.",
+          "url": "https://medievalrhetor.github.io/what-is-rhetoric.html#ars-praedicandi",
+          "inDefinedTermSet": "https://medievalrhetor.github.io/what-is-rhetoric.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://medievalrhetor.github.io/what-is-rhetoric.html#five-canons",
+          "name": "Five Canons of Rhetoric",
+          "description": "Invention, arrangement, style, memory, and delivery: the five parts of making a speech, which became a curriculum in Rome and organized the teaching of rhetoric for centuries.",
+          "url": "https://medievalrhetor.github.io/what-is-rhetoric.html#five-canons",
+          "inDefinedTermSet": "https://medievalrhetor.github.io/what-is-rhetoric.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is rhetoric?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "People have been answering that question for twenty-four centuries, and no two answers match. Aristotle said it is the art of observing, in any given case, the available means of persuasion. Quintilian said it is the science of speaking well, in the mouth of a good man. I. A. Richards called it the study of misunderstanding, and its remedies. Kenneth Burke called it language used as a symbolic means of inducing cooperation. The Medieval Rhetor says it is speech and writing that prescribes or proscribes behavior: the machinery of ought. Rhetoric is bigger than any single answer — which is exactly the fun of studying it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the machinery of ought?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The machinery of ought is rhetoric understood as speech and writing that prescribes or proscribes behavior. A machine has parts, and oughts do: commands, bans, permissions, exemptions. It is the title of the section on prescription versus proscription, and it lights up the corner of rhetoric the other definitions leave dark: power — what words tell people they must do, and must not do."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How was rhetoric taught?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For most of history rhetoric sat at the center of education, and the way it was taught kept changing. It starts in Syracuse, around 467 BCE, when Corax and Tisias wrote the first handbooks, and rhetoric became teachable. Isocrates opened a school in Athens, Aristotle systematized the art, and Rome turned the five canons into a curriculum. Augustine put eloquence to work in the pulpit. The Middle Ages codified the trivium, then split the art into trades: letter-writing at Bologna, preaching everywhere. Erasmus brought it roaring back with imitation and abundance. Then Ramus cut it down, handing invention to dialectic and leaving rhetoric with style and delivery alone. Blair turned it into taste, Harvard turned it into the composition essay, and in 1958 Perelman and Toulmin brought argument itself back as a field. Thirteen turns, one through line: every age teaches rhetoric as whatever that age thinks words are for."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why are there so many definitions of rhetoric?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because each definition lights a different corner of the same big room. Aristotle lights up strategy. Quintilian lights up character. Richards lights up failure, Burke lights up community, and the ought lights up power. That is not a flaw in the definitions. Rhetoric is bigger than any single answer, and the disagreement among the answers is itself the fun of studying it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When did rhetoric stop being taught?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It never stopped — it changed shape. Ramus narrowed it to style and delivery in the 1550s, Blair remade it as taste and belles lettres in 1783, and Harvard moved it from the podium to the written theme in the 1880s. Each age kept teaching rhetoric; each age taught it as whatever that age thought words were for. In 1958 Perelman and Toulmin brought argument itself back as a field, and the modern discipline follows from there."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <div class="topstrip"><div class="wrap topstrip-inner">
+    <a class="handle" href="index.html">The Medieval Rhetor</a>
+    <nav class="topnav" aria-label="Site">
+      <a href="index.html#point">About</a>
+      <a href="index.html#collections">Collections</a>
+      <a href="https://medievalrhetor.github.io/videos/">Videos</a>
+      <a href="index.html#letter">Newsletter</a>
+      <a href="index.html#games">Games</a>
+      <a href="index.html#follow">Follow</a>
+      <a href="shop.html">The Mercery (My Shop)</a>
+      <a href="devices.html">Rhetorical Devices</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div></div>
+
+  <header class="hero"><div class="wrap">
+    <p class="hero-eyebrow">First Principles</p>
+    <h1 class="display">What Is Rhetoric?</h1>
+    <p>People have been answering that question for twenty-four centuries, and no two answers match. Five of the best sit below — Aristotle, Quintilian, I. A. Richards, Kenneth Burke, and one from this shop — followed by the thirteen turns in how the art was taught, from the first handbooks in Syracuse to the modern field. Rhetoric is <strong>bigger than any single answer</strong>. That is not a flaw in the definitions. That is the fun of studying it.</p>
+    <p>— <strong>Dr. Steven Sams, The Medieval Rhetor</strong></p>
+  </div></header>
+
+  <main class="wrap">
+    <section id="rhetoric">
+    <h2 class="sectionhead">Five answers across twenty-four centuries</h2>
+    <p class="sectionintro">Each definition lights a different corner of the same big room. Aristotle lights up strategy. Quintilian lights up character. Richards lights up failure, Burke lights up community — and the ought lights up power.</p>
+      <article class="device" id="aristotle">
+        <h3>Aristotle, c. 335 BCE — the available means of persuasion</h3>
+        <p><strong>“Observing, in any given case, the available means of persuasion.”</strong></p>
+        <p>Aristotle's <em>Rhetoric</em> systematized the art: proofs, genres, the means of persuasion as a course of study. Rhetoric, on this answer, is a capacity — the ability to see, in whatever case is in front of you, what could persuade. It belongs beside the other arts of reasoning, and it works on any subject at all.</p>
+      </article>
+      <article class="device" id="quintilian">
+        <h3>Quintilian, c. 95 CE — speaking well, by a good man</h3>
+        <p><strong>“The science of speaking well — in the mouth of a good man.”</strong></p>
+        <p>Quintilian's <em>Institutio Oratoria</em> built schooling itself around forming the orator: the five canons as a course of study, and the orator as a person formed by that study. The definition carries a condition the others leave out — the speaker's character is part of the art, not an accessory to it.</p>
+      </article>
+      <article class="device" id="richards">
+        <h3>I. A. Richards, 1936 — misunderstanding, and its remedies</h3>
+        <p><strong>“The study of misunderstanding, and its remedies.”</strong></p>
+        <p>Richards, in <em>The Philosophy of Rhetoric</em>, started from failure: words misfire far more often than they land, and most of what goes wrong between people is a misunderstanding with a history. Rhetoric, on this answer, is the study of how meaning goes wrong — and how to put it right.</p>
+      </article>
+      <article class="device" id="burke">
+        <h3>Kenneth Burke, 1950 — language inducing cooperation</h3>
+        <p><strong>“Language as a symbolic means of inducing cooperation.”</strong></p>
+        <p>Burke, in <em>A Rhetoric of Motives</em>, moved the center of the art from persuasion to identification: you persuade a person only insofar as you can talk his language, and talking his language is a way of joining him. Rhetoric is what brings separate people into acting together.</p>
+      </article>
+      <article class="device" id="machinery-of-ought">
+        <h3>The Medieval Rhetor, today — the machinery of ought</h3>
+        <p><strong>“Speech and writing that prescribes or proscribes behavior: the machinery of ought.”</strong></p>
+        <p>The fifth answer is this shop's own. Some speech tells you what is true; the speech this definition catches tells you what to do — and what not to do. A machine has parts, and oughts do: commands, bans, permissions, exemptions. <em>The Machinery of Ought</em> is the title of the section on prescription versus proscription, and the corner it lights is power: what words tell people they must do, and must not do.</p>
+      </article>
+    </section>
+
+    <h2 class="sectionhead">How rhetoric was taught</h2>
+    <p class="sectionintro">Thirteen major turns, from the first handbooks to the modern field. For most of history rhetoric sat at the center of education — a handbook, a school, a narrowing, a revival — and every age taught it as whatever that age thought words were for.</p>
+    <div class="tablewrap">
+      <table class="extable">
+        <thead><tr><th>When</th><th>Where</th><th>The turn</th></tr></thead>
+        <tbody>
+        <tr>
+          <td class="dname"><a href="#taught">c. 467 BCE</a><br><span class="dgloss">Syracuse</span></td>
+          <td>Corax and Tisias write the first handbooks. Rhetoric becomes teachable, not just talent.</td>
+          <td>The first handbooks</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="#taught">c. 390 BCE</a><br><span class="dgloss">Athens</span></td>
+          <td>Isocrates opens his school: rhetoric as a full civic education, learned by imitation and practice.</td>
+          <td>The school</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="#taught">c. 335 BCE</a><br><span class="dgloss">Athens</span></td>
+          <td>Aristotle's <em>Rhetoric</em> systematizes the art: the means of persuasion as a course of study.</td>
+          <td>The system</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="#taught">c. 85 BCE – 95 CE</a><br><span class="dgloss">Rome</span></td>
+          <td>The five canons become a curriculum, and Quintilian builds schooling itself around forming the orator.</td>
+          <td>The curriculum</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="#taught">426 CE</a><br><span class="dgloss">Hippo</span></td>
+          <td>Augustine puts pagan eloquence to work preaching. The sermon becomes a teaching genre.</td>
+          <td>The pulpit</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="#taught">5th–7th centuries</a><br><span class="dgloss">The Latin West</span></td>
+          <td>The trivium is codified: grammar, dialectic, rhetoric — with rhetoric shrinking under dialectic.</td>
+          <td>The ladder</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="#taught">c. 1087 onward</a><br><span class="dgloss">Bologna</span></td>
+          <td>The art splits into trades: letter-writing and preaching manuals. The chancery and the pulpit replace the lecture hall.</td>
+          <td>The split</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="#taught">c. 1210</a><br><span class="dgloss">Paris</span></td>
+          <td>Geoffrey of Vinsauf's <em>Poetria Nova</em>: rhetoric survives in the schools as the art of style, taught through poetry.</td>
+          <td>The survival</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="#taught">1512</a><br><span class="dgloss">Rotterdam</span></td>
+          <td>Erasmus's <em>De copia</em>: the humanist classroom runs on imitation and abundance, and rhetoric returns to the center.</td>
+          <td>The revival</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="#taught">1550s</a><br><span class="dgloss">Paris</span></td>
+          <td>Ramus hands invention and arrangement to dialectic, leaving rhetoric style and delivery. The great narrowing.</td>
+          <td>The narrowing</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="#taught">1783</a><br><span class="dgloss">Edinburgh</span></td>
+          <td>Blair's <em>Lectures</em> make rhetoric a matter of taste, criticism, and belles lettres. The elocution era.</td>
+          <td>The turn to taste</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="#taught">1880s</a><br><span class="dgloss">Harvard</span></td>
+          <td>English A and the composition course: rhetoric leaves the podium for the written theme.</td>
+          <td>The written theme</td>
+        </tr>
+        <tr>
+          <td class="dname"><a href="#taught">1958</a><br><span class="dgloss">Brussels · London</span></td>
+          <td>Perelman's <em>New Rhetoric</em> and Toulmin's <em>Uses of Argument</em> land the same year. Argument returns as a field.</td>
+          <td>The return</td>
+        </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="sectionintro" id="taught">Thirteen turns, one through line: every age teaches rhetoric as whatever that age thinks words are for.</p>
+
+    <p class="deckbanner"><strong>The Arm Yourself decks:</strong> every device in this index, as printed cards — for the classroom, the courtroom, and the debate round. Six decks, $24.95 each. <a href="shop.html">See the decks in the shop →</a></p>
+
+    <p class="deckbanner"><strong>What is rhetoric? is the question; the rhetorical situation is the shape of the answer.</strong> See also <a href="rhetorical-situation.html">the rhetorical situation</a> — its actors, arrows, and devices — <a href="ethos-pathos-logos-examples.html">ethos, pathos, and logos</a> — the three appeals every actor argues through — <a href="rhetorical-devices-examples.html">examples of rhetorical devices</a> — devices from the same index, each defined in plain words with a worked example — and <a href="devices.html">the complete index of rhetorical devices</a>, plus answers to the questions people ask most.</p>
+
+    <h2 class="sectionhead">Questions about rhetoric</h2>
+      <article class="device qa">
+        <h3>What is rhetoric?</h3>
+        <p>People have been answering that question for twenty-four centuries, and no two answers match. Aristotle said it is the art of observing, in any given case, the available means of persuasion. Quintilian said it is the science of speaking well, in the mouth of a good man. I. A. Richards called it the study of misunderstanding, and its remedies. Kenneth Burke called it language used as a symbolic means of inducing cooperation. The Medieval Rhetor says it is speech and writing that prescribes or proscribes behavior: the machinery of ought. Rhetoric is bigger than any single answer — which is exactly the fun of studying it.</p>
+      </article>
+      <article class="device qa">
+        <h3>What is the machinery of ought?</h3>
+        <p>The machinery of ought is rhetoric understood as speech and writing that prescribes or proscribes behavior. A machine has parts, and oughts do: commands, bans, permissions, exemptions. It is the title of the section on prescription versus proscription, and it lights up the corner of rhetoric the other definitions leave dark: power — what words tell people they must do, and must not do.</p>
+      </article>
+      <article class="device qa">
+        <h3>How was rhetoric taught?</h3>
+        <p>For most of history rhetoric sat at the center of education, and the way it was taught kept changing. It starts in Syracuse, around 467 BCE, when Corax and Tisias wrote the first handbooks, and rhetoric became teachable. Isocrates opened a school in Athens, Aristotle systematized the art, and Rome turned the five canons into a curriculum. Augustine put eloquence to work in the pulpit. The Middle Ages codified the trivium, then split the art into trades: letter-writing at Bologna, preaching everywhere. Erasmus brought it roaring back with imitation and abundance. Then Ramus cut it down, handing invention to dialectic and leaving rhetoric with style and delivery alone. Blair turned it into taste, Harvard turned it into the composition essay, and in 1958 Perelman and Toulmin brought argument itself back as a field. Thirteen turns, one through line: every age teaches rhetoric as whatever that age thinks words are for.</p>
+      </article>
+      <article class="device qa">
+        <h3>Why are there so many definitions of rhetoric?</h3>
+        <p>Because each definition lights a different corner of the same big room. Aristotle lights up strategy. Quintilian lights up character. Richards lights up failure, Burke lights up community, and the ought lights up power. That is not a flaw in the definitions. Rhetoric is bigger than any single answer, and the disagreement among the answers is itself the fun of studying it.</p>
+      </article>
+      <article class="device qa">
+        <h3>When did rhetoric stop being taught?</h3>
+        <p>It never stopped — it changed shape. Ramus narrowed it to style and delivery in the 1550s, Blair remade it as taste and belles lettres in 1783, and Harvard moved it from the podium to the written theme in the 1880s. Each age kept teaching rhetoric; each age taught it as whatever that age thought words were for. In 1958 Perelman and Toulmin brought argument itself back as a field, and the modern discipline follows from there.</p>
+      </article>
+  </main>
+
+  <footer><div class="wrap">
+    <p class="signoff">Historical Rhetoric for Modern Fights. — The Medieval Rhetor</p>
+    <p>What is rhetoric? frames every entry in the <a href="devices.html">complete index</a> of the Arm Yourself card decks, built for teachers, students, and anyone who argues. Read the weekly essay at <a href="https://medievalrhetor.substack.com">The Epistola on Substack</a>, or go back to <a href="index.html">the home page</a>.</p>
+  </div></footer>
+</body>
+</html>
