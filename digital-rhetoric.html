@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Rhetoric: How Persuasion Works in Digital Media</title>
+<meta name="description" content="Digital rhetoric: what it is, what changes when persuasion enters feeds, threads, memes, and short video, and what stays the same — from The Medieval Rhetor.">
+<link rel="canonical" href="https://medievalrhetor.github.io/digital-rhetoric.html">
+<meta name="author" content="Steven Sams">
+<meta property="og:title" content="Digital Rhetoric">
+<meta property="og:description" content="Digital rhetoric: what it is, what changes when persuasion enters feeds, threads, memes, and short video, and what stays the same — from The Medieval Rhetor.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://medievalrhetor.github.io/digital-rhetoric.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Digital Rhetoric">
+<meta name="twitter:description" content="Digital rhetoric: what it is, what changes when persuasion enters feeds, threads, memes, and short video, and what stays the same — from The Medieval Rhetor.">
+<link rel="icon" href="data:," />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#112529; --teal-2:#0c1b1f; --ink:#081214; --panel:#162e33; --panel-2:#1a363c;
+    --parchment:#f0e9d0; --parchment-dim:#d8d0b4; --muted:#a8b0a4;
+    --bronze:#b29460; --bronze-bright:#d4af6e; --line:rgba(178,148,96,.32); --line-soft:rgba(240,233,208,.12);
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0; background:var(--ink); color:var(--parchment);
+    font-family:"EB Garamond", Georgia, serif; font-size:19px; line-height:1.6; -webkit-font-smoothing:antialiased}
+  a{color:var(--bronze-bright)}
+  .sans{font-family:"Source Sans 3", system-ui, sans-serif}
+  .wrap{width:min(1120px, calc(100% - 40px)); margin:0 auto}
+  .topstrip{border-bottom:1px solid var(--line-soft); background:rgba(8,18,20,.92); position:sticky; top:0; z-index:20; backdrop-filter:blur(10px)}
+  .topstrip-inner{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 0}
+  .handle{font-family:"Source Sans 3", system-ui, sans-serif; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--bronze-bright); text-decoration:none; font-weight:700; white-space:nowrap}
+  .topnav{display:flex; gap:22px; flex-wrap:wrap; justify-content:flex-end}
+  .topnav a{font-family:"Source Sans 3", system-ui, sans-serif; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--parchment-dim); text-decoration:none; font-weight:600}
+  .topnav a:hover{color:var(--parchment)}
+  .hero{background:radial-gradient(900px 500px at 15% -10%, rgba(178,148,96,.14), transparent 60%), linear-gradient(180deg, var(--teal) 0%, var(--teal-2) 78%, var(--ink) 100%); border-bottom:1px solid var(--line); padding:56px 0 48px}
+  .hero-eyebrow{font-family:"Source Sans 3", system-ui, sans-serif; letter-spacing:.28em; font-size:13px; font-weight:700; text-transform:uppercase; color:var(--bronze-bright); margin:0 0 18px}
+  h1.display{font-family:"Cinzel", serif; font-weight:800; font-size:clamp(36px, 6vw, 64px); line-height:1.02; margin:0 0 18px; color:var(--parchment)}
+  .hero p{max-width:46em; color:var(--parchment-dim); font-size:20px}
+  .hero p strong{color:var(--parchment)}
+  .device{background:var(--panel); border:1px solid var(--line-soft); border-radius:var(--radius); padding:22px 26px; margin:18px 0}
+  .device h3{font-family:"Cinzel", serif; font-size:24px; margin:0 0 8px; color:var(--parchment)}
+  .device p{margin:0 0 12px; color:var(--parchment-dim)}
+  .device p:last-child{margin-bottom:0}
+  .sectionhead{font-family:"Cinzel", serif; font-size:34px; color:var(--bronze-bright); border-bottom:1px solid var(--line); padding-bottom:6px; margin:44px 0 8px}
+  .sectionintro{color:var(--parchment-dim); max-width:46em}
+  .tablewrap{overflow-x:auto; margin:18px 0}
+  table.extable{border-collapse:collapse; width:100%; min-width:760px; background:var(--panel); border:1px solid var(--line-soft); border-radius:var(--radius); overflow:hidden}
+  .extable th{font-family:"Source Sans 3", system-ui, sans-serif; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--bronze); text-align:left; padding:14px 18px; border-bottom:1px solid var(--line); background:var(--panel-2)}
+  .extable td{padding:16px 18px; border-bottom:1px solid var(--line-soft); vertical-align:top; color:var(--parchment-dim); font-size:18px}
+  .extable tr:last-child td{border-bottom:none}
+  .extable td.dname{white-space:nowrap}
+  .extable td.dname a{font-family:"Cinzel", serif; font-size:20px; color:var(--parchment); text-decoration:none}
+  .extable td.dname a:hover{color:var(--bronze-bright)}
+  .dgloss{font-style:italic; font-size:16px; color:var(--bronze-bright); white-space:normal}
+  .deckbanner{margin:22px 0 0; background:var(--panel); border:1px solid var(--line); border-radius:var(--radius);
+    padding:13px 20px; font-family:"Source Sans 3", system-ui, sans-serif; font-size:16.5px; line-height:1.45; color:var(--parchment-dim)}
+  .deckbanner strong{color:var(--parchment)}
+  .deckbanner a{font-weight:700; white-space:nowrap}
+
+  .byline{font-family:"Source Sans 3", system-ui, sans-serif; font-size:14.5px; letter-spacing:.05em; color:var(--muted); margin:16px 0 0}
+  .byline strong{color:var(--parchment)}
+  .tldr{background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--bronze); border-radius:var(--radius); padding:18px 24px; margin:26px 0 4px}
+  .tldr .tldr-label{font-family:"Source Sans 3", system-ui, sans-serif; font-size:12.5px; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--bronze-bright); margin:0 0 8px}
+  .tldr p{margin:0; color:var(--parchment-dim)}
+  .tldr p strong{color:var(--parchment)}
+  ul.points{color:var(--parchment-dim); max-width:46em; margin:8px 0 12px; padding-left:22px}
+  ul.points li{margin:4px 0}
+  ul.points li::marker{color:var(--bronze-bright)}
+  .device ul.points{margin-bottom:0}
+  footer{border-top:1px solid var(--line); margin-top:56px; padding:30px 0 44px; color:var(--muted); font-size:17px}
+  footer .signoff{color:var(--parchment-dim); font-style:italic}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is digital rhetoric?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Digital rhetoric is both the study of how persuasion works in digital media and the practice of persuading there. It asks who is speaking, who is addressed, who decides, and what the occasion is, and then it asks what the medium itself changes: how feeds assemble an audience, how images and links join the writing, and how public replies keep judging an argument after it is posted."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between digital rhetoric and traditional rhetoric?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The questions are the same and the setting is different. Traditional rhetoric studies persuasion wherever it happens, in a courtroom, a legislature, a pulpit, or a letter. Digital rhetoric studies persuasion in digital media, where a ranking system helps assemble the audience, where writing is joined to images, video, and links, and where replies are public and immediate. The old questions about speaker, audience, judge, and occasion still govern. The medium adds new conditions they have to govern under."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are examples of digital rhetoric?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A thread that builds an argument post by post, a meme that compresses a claim into an image and a caption, a short video that teaches or argues in under a minute, and a quote-post that answers another post by displaying it are all digital rhetoric. So are campaign pages, product pages, comment threads, and any other writing or speaking online that tries to change what its audience believes or does."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the algorithm matter in digital rhetoric?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An algorithm is the ranking system that decides what each person sees. Because that system decides which posts reach which people, a writer online addresses two audiences at once: the people who might be persuaded, and the system that carries the words to them. A post can be well argued and still reach almost no one, and a weaker post can travel far because the system carried it. Digital rhetoric studies both halves of that delivery."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://medievalrhetor.github.io/digital-rhetoric.html#article",
+      "headline": "Digital Rhetoric: How Persuasion Works in Digital Media",
+      "description": "Digital rhetoric: what it is, what changes when persuasion enters feeds, threads, memes, and short video, and what stays the same \u2014 from The Medieval Rhetor.",
+      "url": "https://medievalrhetor.github.io/digital-rhetoric.html",
+      "author": {
+        "@id": "https://medievalrhetor.github.io/#steven-sams"
+      },
+      "publisher": {
+        "@id": "https://medievalrhetor.github.io/#organization"
+      },
+      "about": {
+        "@id": "https://medievalrhetor.github.io/digital-rhetoric.html"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://medievalrhetor.github.io/#steven-sams",
+      "name": "Steven Sams",
+      "honorificPrefix": "Dr.",
+      "jobTitle": "Rhetorician and educator",
+      "description": "Dr. Steven Sams, The Medieval Rhetor: a PhD in English whose work recovers the rhetorical devices and fallacies of the classical and medieval worlds for modern arguments.",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Georgia State University"
+      },
+      "url": "https://medievalrhetor.github.io/"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://medievalrhetor.github.io/#organization",
+      "name": "The Medieval Rhetor",
+      "url": "https://medievalrhetor.github.io/",
+      "founder": {
+        "@id": "https://medievalrhetor.github.io/#steven-sams"
+      },
+      "sameAs": [
+        "https://bsky.app/profile/armorica9.bsky.social",
+        "https://ko-fi.com/medievalrhetor",
+        "https://medievalrhetor.substack.com",
+        "https://www.facebook.com/100100005047237",
+        "https://www.instagram.com/armorica9/",
+        "https://www.pinterest.com/armorica9/",
+        "https://www.threads.com/@armorica9",
+        "https://www.tiktok.com/@medievalrhetor",
+        "https://www.youtube.com/@stevensams1919"
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <div class="topstrip"><div class="wrap topstrip-inner">
+    <a class="handle" href="index.html">The Medieval Rhetor</a>
+    <nav class="topnav" aria-label="Site">
+      <a href="index.html#point">About</a>
+      <a href="index.html#collections">Collections</a>
+      <a href="https://medievalrhetor.github.io/videos/">Videos</a>
+      <a href="index.html#letter">Newsletter</a>
+      <a href="index.html#games">Games</a>
+      <a href="index.html#follow">Follow</a>
+      <a href="shop.html">The Mercery (My Shop)</a>
+      <a href="devices.html">Rhetorical Devices</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div></div>
+
+  <header class="hero"><div class="wrap">
+    <p class="hero-eyebrow">The Medium</p>
+    <h1 class="display">Digital Rhetoric</h1>
+    <p class="byline">By <strong>Dr. Steven Sams</strong>, PhD in English, Georgia State University — The Medieval Rhetor</p>
+    <p>Digital rhetoric is the study of how persuasion works in digital media, and it is also the practice of persuading there. The two halves belong together. A scholar can study a thread the way an earlier scholar studied a courtroom speech, naming who speaks, who listens, and who decides. A writer posting in that same thread is doing the persuading, choosing words for an audience that a feed will assemble and a ranking system will sort.</p>
+    <p>It starts from the same definition this site uses everywhere. Rhetoric is <strong>“Speech and writing that prescribes or proscribes behavior or thought.”</strong> Digital rhetoric asks how that prescribing and proscribing works when the speech arrives on a phone, in a feed, beside a video, and under a row of public replies. (The full argument for the definition is at <a href="what-is-rhetoric.html">What is rhetoric?</a>)</p>
+    <p>This page lays out what stays the same, what actually changes online, and what forms the new setting has produced. The method for taking any single piece apart is at <a href="rhetorical-analysis.html">rhetorical analysis</a>, and the working parts are in the <a href="devices.html">complete index of rhetorical devices</a>. — <strong>Dr. Steven Sams, The Medieval Rhetor</strong></p>
+  </div></header>
+
+  <main class="wrap">
+    <div class="tldr">
+      <p class="tldr-label">In short</p>
+      <p><strong>Digital rhetoric is both the study of how persuasion works in digital media and the practice of persuading there.</strong> The old questions still govern: who is speaking, who is addressed, who decides, and what the occasion demands. What changes is the setting. A feed and its ranking system help assemble the audience, so a writer addresses people and the system that carries the words to them at the same time. Writing is joined to images, video, and links. Replies are public and immediate, so an argument keeps being judged after it is posted. And the medium has grown forms of its own, including the thread, the meme, the short video, and the quote-post.</p>
+    </div>
+
+    <h2 class="sectionhead">What digital rhetoric is</h2>
+    <p class="sectionintro">Start with the plain definition. Digital rhetoric is rhetoric in digital media: the posts, pages, videos, comments, and messages through which people now argue, teach, sell, campaign, and console one another online. Wherever words and images are arranged to change what an audience believes or does, rhetoric is at work, and when the arranging happens in digital media, the work is digital rhetoric.</p>
+    <p class="sectionintro">The term names a study and a practice at once, and keeping both in view matters. As a study, it is a branch of rhetorical scholarship. Scholars examine digital texts the way rhetoricians have always examined texts, asking who made each choice and what each choice does to the audience it reaches. As a practice, it is what every poster, creator, campaigner, and commenter does, whether or not they know the names for what they are doing. Most of them do it by instinct. Instinct can be trained, and naming what is happening is the first part of the training.</p>
+    <p class="sectionintro">That double sense is not new. Rhetoric itself has always been both an art that people practice and a study of that art. The classical teachers wrote handbooks because they taught students to speak, and the handbooks became the study. Digital rhetoric follows the same pattern in a new setting. The setting is new enough that its habits are still forming, which is exactly why the older discipline is useful. It supplies tested questions for a medium that changes its formats every few years.</p>
+
+    <h2 class="sectionhead">The old questions in a new place</h2>
+    <p class="sectionintro">A speech in Athens and a post in a feed look nothing alike, and the questions that explain them are the same questions. Who is speaking, and what does the speaker want? Who is being addressed, and what does that audience already believe? Who decides the matter, and what occasion called the words forth? Those questions describe the rhetorical situation, and they govern digital persuasion just as they governed the courtroom and the assembly.</p>
+    <p class="sectionintro">The speaker still has to be believed. Ethos, persuasion through the speaker’s character and the trust an audience grants, is built online out of a record: earlier posts, a consistent name and face, claims that held up, and corrections made in public when a claim did not. The audience still has to feel and to reason. Pathos, persuasion through emotion, and logos, persuasion through reasons and evidence an audience can check, work in a post exactly as they work in a speech, and they are treated in full at <a href="ethos-pathos-logos-examples.html">ethos, pathos, and logos</a>.</p>
+    <p class="sectionintro">The judge still matters, and online the judge is often the audience itself. A post asks its readers to rule: to agree, to share, to buy, to vote, or simply to keep believing what the post has told them. The occasion still sets the limits. A post written during a breaking event is read differently from the same post written a week later, and the Greeks’ word for the ripe moment, <em>kairos</em>, the opening that will not stay open, fits a feed better than it fits almost anything else. The full framework is mapped at <a href="rhetorical-situation.html">the rhetorical situation</a>. Learn those parts first. The changes described below are changes to the conditions the old questions work under, not replacements for the questions.</p>
+
+    <h2 class="sectionhead">What actually changes online</h2>
+    <p class="sectionintro">Four changes do most of the work. None of them abolishes the old art. Each one alters who hears the argument, what the argument is made of, how long the judging lasts, and what shapes an argument can take.</p>
+    <article class="device">
+      <h3>Two audiences at once</h3>
+      <p>A speaker in a hall faces the audience in the room. A writer online faces an audience that has not fully assembled yet. The platform’s feed gathers it, person by person, and an algorithm decides much of the gathering. An algorithm, in plain words, is the ranking system that decides what each person sees: it sorts the posts available to each reader and shows some of them first, some of them later, and some of them not at all.</p>
+      <p>So the writer addresses two audiences at once. The first audience is the people, who can be persuaded by reasons, stories, and character. The second audience is the system that carries the words to them, which cannot be persuaded at all and can only be satisfied or ignored. A post that readers would love can still fail if the system never carries it to them, and a post the system carries widely can fail with every person who reads it. Digital rhetoric studies that double address honestly instead of pretending the carrier is not there.</p>
+    </article>
+    <article class="device">
+      <h3>Writing joined to images, video, and links</h3>
+      <p>A classical speech was words and a voice. A digital argument is usually a bundle. The writing arrives joined to a photograph or a drawing, to a clip of video, to a link that leads out to a source or a longer argument, and to a caption that tells the reader how to take the whole bundle. Each part does rhetorical work. The image can carry the feeling. The clip can carry the proof, because the audience watches the event instead of trusting a description of it. The link can carry the evidence, because a claim can point at its grounds instead of merely asserting them.</p>
+      <p>The bundle also creates new ways to fail. An image can promise what the words never argue. A clip can be cut so that it shows less than it seems to show. A link can lead somewhere weaker than the sentence that cites it. Reading digital rhetoric means reading the bundle as one act of persuasion and checking whether its parts agree with one another.</p>
+    </article>
+    <article class="device">
+      <h3>Replies that are public and immediate</h3>
+      <p>A pamphlet could be answered, but the answer took weeks and reached a different room. A post is answered in the same place, within minutes, in front of the same audience, and the answers stay attached to it. The replies, the corrections, the jokes at the post’s expense, and the quote-posts that carry it to new audiences all become part of what later readers encounter. The argument is never only the original text again.</p>
+      <p>That means an argument keeps being judged after it is posted. A claim that looked settled in the morning can be rejudged by evening, when a reply with better evidence is sitting directly beneath it. Skilled digital writers write for that afterlife. They state claims they can defend in the replies, they correct errors openly when the replies catch one, and they treat a good-faith objection as part of the occasion rather than as an interruption of it.</p>
+    </article>
+    <article class="device">
+      <h3>Forms native to the medium</h3>
+      <p>Every medium grows forms that fit its conditions, and digital media have grown theirs quickly. Four of them now do a large share of the persuading online, and each one shapes what can be argued inside it.</p>
+      <ul class="points">
+        <li><strong>The thread:</strong> a chain of short linked posts that builds one argument step by step, each post small enough to read at a glance and ordered so the conclusion lands last.</li>
+        <li><strong>The meme:</strong> an image and a short caption, copied and varied by many hands, that compresses a claim into a joke or a judgment the audience recognizes at once.</li>
+        <li><strong>The short video:</strong> a spoken argument or lesson delivered to camera in a minute or a few minutes, where the speaker’s face, voice, and pacing do work that print cannot do.</li>
+        <li><strong>The quote-post:</strong> a new post built on top of someone else’s post, displaying the original while answering it, so the reply and the thing replied to travel together.</li>
+      </ul>
+      <p>None of these forms is a lesser kind of rhetoric. Each is a set of constraints, and constraints are what rhetorical skill has always worked with. A sonnet is a constraint. So is a two-minute limit at a public hearing, and so is a thread.</p>
+    </article>
+
+    <h2 class="sectionhead">Reading and writing in the feed</h2>
+    <p class="sectionintro">For a reader, digital rhetoric supplies the same discipline that <a href="rhetorical-analysis.html">rhetorical analysis</a> supplies for a speech. Name the speaker and the speaker’s stake. Name the audience the post was built for, and ask whether you are that audience or a bystander it picked up on the way past. Ask what the bundle’s parts are doing separately, the image, the clip, the caption, and the link. Then read the replies before ruling, because the strongest answer to the post is often already attached to it.</p>
+    <p class="sectionintro">For a writer, the discipline runs the other way. Decide what the post asks for before drafting it, and keep the ask small enough for the form. Build trust the slow way, with a record that holds up. Write claims that can survive the replies, and plan to stay for the replies rather than posting and vanishing. Respect the carrier without serving it: the ranking system decides who sees the post, but the people who see it decide whether it deserved to be seen, and only the second decision compounds over time. The named techniques that do this work, in feeds and everywhere else, are defined with worked examples in the <a href="devices.html">complete index of rhetorical devices</a> and the selection at <a href="rhetorical-devices-examples.html">rhetorical devices with examples</a>.</p>
+
+    <h2 class="sectionhead">Digital rhetoric in practice</h2>
+    <p class="sectionintro">This site is itself an exercise in the subject it teaches. The Medieval Rhetor’s daily practice is a short-video and thread practice: brief lessons and arguments posted to social platforms, each one teaching a piece of historical rhetoric by naming the device at work in a current argument and showing the same device at work in a classical or medieval one. The <a href="videos/">video lessons</a> take the devices one at a time, and the threads work through current speeches and posts with the same questions this page has laid out.</p>
+    <p class="sectionintro">The point of the practice is the continuity. The devices the classical teachers named were built for courtrooms, assemblies, and pulpits, and they work in feeds because the human situation underneath them has not changed. People still grant trust, still feel before they finish reasoning, still check evidence when it is offered, and still rule on what they hear. A feed changes who assembles the audience and how fast the replies arrive. It does not change what persuasion is.</p>
+
+    <p class="deckbanner"><strong>The Arm Yourself decks:</strong> the devices this page teaches you to spot, as printed cards — for the classroom, the courtroom, and the debate round. $24.95 each. <a href="shop.html">See the decks in the shop →</a></p>
+
+    <p class="deckbanner"><strong>Digital rhetoric starts from the definition and works outward.</strong> Begin with <a href="what-is-rhetoric.html">what rhetoric is</a>, then the situation it works in, <a href="rhetorical-situation.html">the rhetorical situation</a>, then the method for taking a text apart, <a href="rhetorical-analysis.html">rhetorical analysis</a>, and then the working parts in the <a href="devices.html">complete index of rhetorical devices</a>. The <a href="videos/">video lessons</a> teach the same devices in short spoken lessons, one device at a time.</p>
+
+    <h2 class="sectionhead">Questions about digital rhetoric</h2>
+      <article class="device qa">
+        <h3>What is digital rhetoric?</h3>
+        <p>Digital rhetoric is both the study of how persuasion works in digital media and the practice of persuading there. It asks who is speaking, who is addressed, who decides, and what the occasion is, and then it asks what the medium itself changes: how feeds assemble an audience, how images and links join the writing, and how public replies keep judging an argument after it is posted.</p>
+      </article>
+      <article class="device qa">
+        <h3>What is the difference between digital rhetoric and traditional rhetoric?</h3>
+        <p>The questions are the same and the setting is different. Traditional rhetoric studies persuasion wherever it happens, in a courtroom, a legislature, a pulpit, or a letter. Digital rhetoric studies persuasion in digital media, where a ranking system helps assemble the audience, where writing is joined to images, video, and links, and where replies are public and immediate. The old questions about speaker, audience, judge, and occasion still govern. The medium adds new conditions they have to govern under.</p>
+      </article>
+      <article class="device qa">
+        <h3>What are examples of digital rhetoric?</h3>
+        <p>A thread that builds an argument post by post, a meme that compresses a claim into an image and a caption, a short video that teaches or argues in under a minute, and a quote-post that answers another post by displaying it are all digital rhetoric. So are campaign pages, product pages, comment threads, and any other writing or speaking online that tries to change what its audience believes or does.</p>
+      </article>
+      <article class="device qa">
+        <h3>Why does the algorithm matter in digital rhetoric?</h3>
+        <p>An algorithm is the ranking system that decides what each person sees. Because that system decides which posts reach which people, a writer online addresses two audiences at once: the people who might be persuaded, and the system that carries the words to them. A post can be well argued and still reach almost no one, and a weaker post can travel far because the system carried it. Digital rhetoric studies both halves of that delivery.</p>
+      </article>
+  </main>
+
+  <footer><div class="wrap">
+    <p class="signoff">Historical Rhetoric for Modern Fights. — The Medieval Rhetor</p>
+    <p>The devices named on this page run on the <a href="devices.html">complete index</a> of the Arm Yourself card decks, built for teachers, students, and anyone who argues. Read the weekly essay at <a href="https://medievalrhetor.substack.com">The Epistola on Substack</a>, or go back to <a href="index.html">the home page</a>.</p>
+  </div></footer>
+</body>
+</html>

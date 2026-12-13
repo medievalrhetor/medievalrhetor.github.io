@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Persuasive Writing: How to Bring a Reader to a Judgment</title>
+<meta name="description" content="Persuasive writing: what it is, how to name the reader who decides, how to build a case, how to answer the other side, and how to end with a clear ask, from The Medieval Rhetor.">
+<link rel="canonical" href="https://medievalrhetor.github.io/persuasive-writing.html">
+<meta name="author" content="Steven Sams">
+<meta property="og:title" content="Persuasive Writing">
+<meta property="og:description" content="Persuasive writing: what it is, how to name the reader who decides, how to build a case, how to answer the other side, and how to end with a clear ask, from The Medieval Rhetor.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://medievalrhetor.github.io/persuasive-writing.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Persuasive Writing">
+<meta name="twitter:description" content="Persuasive writing: what it is, how to name the reader who decides, how to build a case, how to answer the other side, and how to end with a clear ask, from The Medieval Rhetor.">
+<link rel="icon" href="data:," />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#112529; --teal-2:#0c1b1f; --ink:#081214; --panel:#162e33; --panel-2:#1a363c;
+    --parchment:#f0e9d0; --parchment-dim:#d8d0b4; --muted:#a8b0a4;
+    --bronze:#b29460; --bronze-bright:#d4af6e; --line:rgba(178,148,96,.32); --line-soft:rgba(240,233,208,.12);
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0; background:var(--ink); color:var(--parchment);
+    font-family:"EB Garamond", Georgia, serif; font-size:19px; line-height:1.6; -webkit-font-smoothing:antialiased}
+  a{color:var(--bronze-bright)}
+  .sans{font-family:"Source Sans 3", system-ui, sans-serif}
+  .wrap{width:min(1120px, calc(100% - 40px)); margin:0 auto}
+  .topstrip{border-bottom:1px solid var(--line-soft); background:rgba(8,18,20,.92); position:sticky; top:0; z-index:20; backdrop-filter:blur(10px)}
+  .topstrip-inner{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 0}
+  .handle{font-family:"Source Sans 3", system-ui, sans-serif; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--bronze-bright); text-decoration:none; font-weight:700; white-space:nowrap}
+  .topnav{display:flex; gap:22px; flex-wrap:wrap; justify-content:flex-end}
+  .topnav a{font-family:"Source Sans 3", system-ui, sans-serif; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--parchment-dim); text-decoration:none; font-weight:600}
+  .topnav a:hover{color:var(--parchment)}
+  .hero{background:radial-gradient(900px 500px at 15% -10%, rgba(178,148,96,.14), transparent 60%), linear-gradient(180deg, var(--teal) 0%, var(--teal-2) 78%, var(--ink) 100%); border-bottom:1px solid var(--line); padding:56px 0 48px}
+  .hero-eyebrow{font-family:"Source Sans 3", system-ui, sans-serif; letter-spacing:.28em; font-size:13px; font-weight:700; text-transform:uppercase; color:var(--bronze-bright); margin:0 0 18px}
+  h1.display{font-family:"Cinzel", serif; font-weight:800; font-size:clamp(36px, 6vw, 64px); line-height:1.02; margin:0 0 18px; color:var(--parchment)}
+  .hero p{max-width:46em; color:var(--parchment-dim); font-size:20px}
+  .hero p strong{color:var(--parchment)}
+  .device{background:var(--panel); border:1px solid var(--line-soft); border-radius:var(--radius); padding:22px 26px; margin:18px 0}
+  .device h3{font-family:"Cinzel", serif; font-size:24px; margin:0 0 8px; color:var(--parchment)}
+  .device p{margin:0 0 12px; color:var(--parchment-dim)}
+  .device p:last-child{margin-bottom:0}
+  .sectionhead{font-family:"Cinzel", serif; font-size:34px; color:var(--bronze-bright); border-bottom:1px solid var(--line); padding-bottom:6px; margin:44px 0 8px}
+  .sectionintro{color:var(--parchment-dim); max-width:46em}
+  .tablewrap{overflow-x:auto; margin:18px 0}
+  table.extable{border-collapse:collapse; width:100%; min-width:760px; background:var(--panel); border:1px solid var(--line-soft); border-radius:var(--radius); overflow:hidden}
+  .extable th{font-family:"Source Sans 3", system-ui, sans-serif; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--bronze); text-align:left; padding:14px 18px; border-bottom:1px solid var(--line); background:var(--panel-2)}
+  .extable td{padding:16px 18px; border-bottom:1px solid var(--line-soft); vertical-align:top; color:var(--parchment-dim); font-size:18px}
+  .extable tr:last-child td{border-bottom:none}
+  .extable td.dname{white-space:nowrap}
+  .extable td.dname a{font-family:"Cinzel", serif; font-size:20px; color:var(--parchment); text-decoration:none}
+  .extable td.dname a:hover{color:var(--bronze-bright)}
+  .dgloss{font-style:italic; font-size:16px; color:var(--bronze-bright); white-space:normal}
+  .deckbanner{margin:22px 0 0; background:var(--panel); border:1px solid var(--line); border-radius:var(--radius);
+    padding:13px 20px; font-family:"Source Sans 3", system-ui, sans-serif; font-size:16.5px; line-height:1.45; color:var(--parchment-dim)}
+  .deckbanner strong{color:var(--parchment)}
+  .deckbanner a{font-weight:700; white-space:nowrap}
+
+  .byline{font-family:"Source Sans 3", system-ui, sans-serif; font-size:14.5px; letter-spacing:.05em; color:var(--muted); margin:16px 0 0}
+  .byline strong{color:var(--parchment)}
+  .tldr{background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--bronze); border-radius:var(--radius); padding:18px 24px; margin:26px 0 4px}
+  .tldr .tldr-label{font-family:"Source Sans 3", system-ui, sans-serif; font-size:12.5px; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--bronze-bright); margin:0 0 8px}
+  .tldr p{margin:0; color:var(--parchment-dim)}
+  .tldr p strong{color:var(--parchment)}
+  ul.points{color:var(--parchment-dim); max-width:46em; margin:8px 0 12px; padding-left:22px}
+  ul.points li{margin:4px 0}
+  ul.points li::marker{color:var(--bronze-bright)}
+  .device ul.points{margin-bottom:0}
+  footer{border-top:1px solid var(--line); margin-top:56px; padding:30px 0 44px; color:var(--muted); font-size:17px}
+  footer .signoff{color:var(--parchment-dim); font-style:italic}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do you start a persuasive essay?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start by naming your reader and your ask, on paper, before you draft anything. Write down who will decide, what that person cares about, and the one sentence that states what you want. Then open the essay itself with the situation your reader already recognizes and end your first paragraph with that one-sentence ask, so the reader knows from the start what judgment you are asking for."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many arguments should a persuasive essay make?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Make two or three strong arguments, and make each one fully. A reader can hold a small number of reasons in mind, check them, and repeat them to someone else. Five thin arguments invite the reader to pick the weakest one and judge the whole case by it. Order the arguments with the strongest first, support each with evidence the reader can check, and stop when the case is made."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you answer the other side in persuasive writing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "State the other side's best argument fairly, in words its own supporters would accept. Concede the part of it that is true. Then reply to the rest with your evidence, and show why your ask still stands. Answering fairly builds credibility, because a reader trusts a writer who has plainly heard the strongest objection and has answered it instead of hiding from it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What makes writing persuasive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Writing is persuasive when a reader can tell who is being asked, what is being asked, and why the ask deserves a yes. The writer names the actual reader, states the request in one sentence, builds the case from reasons and checkable evidence, answers the other side fairly, and ends by asking plainly for the judgment or the action. Vague writing asks for nothing, and it usually gets it."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://medievalrhetor.github.io/persuasive-writing.html#article",
+      "headline": "Persuasive Writing: How to Bring a Reader to a Judgment",
+      "description": "Persuasive writing: what it is, how to name the reader who decides, how to build a case, how to answer the other side, and how to end with a clear ask, from The Medieval Rhetor.",
+      "url": "https://medievalrhetor.github.io/persuasive-writing.html",
+      "author": {
+        "@id": "https://medievalrhetor.github.io/#steven-sams"
+      },
+      "publisher": {
+        "@id": "https://medievalrhetor.github.io/#organization"
+      },
+      "about": {
+        "@id": "https://medievalrhetor.github.io/persuasive-writing.html"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://medievalrhetor.github.io/#steven-sams",
+      "name": "Steven Sams",
+      "honorificPrefix": "Dr.",
+      "jobTitle": "Rhetorician and educator",
+      "description": "Dr. Steven Sams, The Medieval Rhetor: a PhD in English whose work recovers the rhetorical devices and fallacies of the classical and medieval worlds for modern arguments.",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Georgia State University"
+      },
+      "url": "https://medievalrhetor.github.io/"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://medievalrhetor.github.io/#organization",
+      "name": "The Medieval Rhetor",
+      "url": "https://medievalrhetor.github.io/",
+      "founder": {
+        "@id": "https://medievalrhetor.github.io/#steven-sams"
+      },
+      "sameAs": [
+        "https://bsky.app/profile/armorica9.bsky.social",
+        "https://ko-fi.com/medievalrhetor",
+        "https://medievalrhetor.substack.com",
+        "https://www.facebook.com/100100005047237",
+        "https://www.instagram.com/armorica9/",
+        "https://www.pinterest.com/armorica9/",
+        "https://www.threads.com/@armorica9",
+        "https://www.tiktok.com/@medievalrhetor",
+        "https://www.youtube.com/@stevensams1919"
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <div class="topstrip"><div class="wrap topstrip-inner">
+    <a class="handle" href="index.html">The Medieval Rhetor</a>
+    <nav class="topnav" aria-label="Site">
+      <a href="index.html#point">About</a>
+      <a href="index.html#collections">Collections</a>
+      <a href="https://medievalrhetor.github.io/videos/">Videos</a>
+      <a href="index.html#letter">Newsletter</a>
+      <a href="index.html#games">Games</a>
+      <a href="index.html#follow">Follow</a>
+      <a href="shop.html">The Mercery (My Shop)</a>
+      <a href="devices.html">Rhetorical Devices</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div></div>
+
+  <header class="hero"><div class="wrap">
+    <p class="hero-eyebrow">The Craft</p>
+    <h1 class="display">Persuasive Writing</h1>
+    <p class="byline">By <strong>Dr. Steven Sams</strong>, PhD in English, Georgia State University — The Medieval Rhetor</p>
+    <p>Persuasive writing is writing meant to bring a reader to a judgment or an action. The reader finishes the page and rules one way rather than another, or signs, or votes, or buys, or changes a plan. Everything else on the page, the facts, the stories, and the sentences themselves, is there to earn that ruling.</p>
+    <p>That is because rhetoric itself, as this site uses the word, is <strong>"Speech and writing that prescribes or proscribes behavior or thought."</strong> Persuasive writing is that definition at work on paper. It tells a reader what to think or what to do, and it accepts the burden that comes with telling. It has to give reasons the reader can weigh. (The full argument for the definition is at <a href="what-is-rhetoric.html">What is rhetoric?</a>)</p>
+    <p>This page is the working method, in the order a writer actually uses it. The companion pages cover the parts in depth: the techniques at <a href="persuasive-techniques.html">persuasive techniques</a>, the reading side of the craft in <a href="rhetorical-analysis.html">rhetorical analysis</a>, and the occasion every piece works in at <a href="rhetorical-situation.html">the rhetorical situation</a>. — <strong>Dr. Steven Sams, The Medieval Rhetor</strong></p>
+  </div></header>
+
+  <main class="wrap">
+    <div class="tldr">
+      <p class="tldr-label">In short</p>
+      <p><strong>Persuasive writing brings a reader to a judgment or an action, and it works in a set order.</strong> First, name the actual reader, who is a judge and not a sponge. Second, settle what you are asking for, in one sentence. Third, build the case from your strongest reasons and from evidence the reader can check. Fourth, answer the other side fairly and reply to it. Fifth, arrange the whole piece so it ends by asking plainly for the verdict. This page takes each step in turn and shows what it looks like on the page.</p>
+    </div>
+
+    <h2 class="sectionhead">What persuasive writing is</h2>
+    <p class="sectionintro">A persuasive piece is not a report with an opinion added at the end. A report hands the reader information and stops. A persuasive piece hands the reader information in a chosen order, for a stated purpose, and then asks for something. The ask is what makes it persuasive. A piece that asks for nothing may inform, and it may entertain, and it may display the writer's knowledge at length. It does not persuade.</p>
+    <p class="sectionintro">The forms are everywhere. An essay arguing for a change in school policy is persuasive writing. So is a letter to a city council, an application essay, a grant proposal, a product review that ends in a recommendation, and an editorial in a newspaper. The forms differ in length and in ceremony. The work underneath them is the same work, and it can be learned as a sequence of five decisions.</p>
+    <p class="sectionintro">Notice what the definition rules out. Volume is not persuasion. Neither is intensity. A page of exclamation points asks loudly and argues weakly, and readers can tell the difference within a paragraph. Persuasion is measured at the reader's end, in the judgment the reader hands down, and every step below is aimed at that moment.</p>
+
+    <h2 class="sectionhead">First: know who decides</h2>
+    <p class="sectionintro">Treat your reader as a judge, not a sponge. A sponge takes in whatever is poured on it and asks nothing. A judge listens with a standard in mind, tests what she hears against what she already knows, and rules. Real readers are judges. They arrive with beliefs, with loyalties, with limited time, and with experience that may not match yours. Writing that forgets this pours information onto the page and wonders why nothing was absorbed.</p>
+    <p class="sectionintro">So the first task is naming. Name the actual reader, a person or a small group of people, and not a category like "the general public." Then name what that reader cares about, in the reader's own terms. A school board member deciding on a budget cares about cost, about fairness between schools, and about what parents will say at the next meeting. An essay that speaks to those cares can be heard. An essay that speaks only to the writer's cares cannot, however true its facts are.</p>
+    <p class="sectionintro">The Roman orator Cicero, in the first century BCE, wrote speeches for juries, and a jury is the judge in its purest form. His speeches keep returning to what the jurors themselves valued, their standing as Roman citizens, their fear of disorder, and their pride in the law. He was not informing them in the abstract. He was giving particular men reasons they could act on, in language their own values had already prepared. Your reader deserves the same courtesy, and the same precision.</p>
+
+    <h2 class="sectionhead">Second: settle what you are asking for</h2>
+    <p class="sectionintro">Before you draft, write your ask in one sentence. Not a topic, and not a theme. A sentence with a ruling in it. "The council should fund the branch library for another year." "This applicant should be admitted." "The committee should reject the proposal and keep the current schedule." If you cannot write that sentence, you do not yet know what your piece is for, and the reader will not discover it for you.</p>
+    <p class="sectionintro">The one sentence does three kinds of work. The first part is selection, because every fact and example you own gets tested against it, and what does not serve the sentence is cut. The second part is order, because the sentence tells you what the reader must believe first, second, and third in order to reach it. The third part is honesty, because a stated ask can be argued with, and a hidden one cannot. Readers resent discovering at the end that they were being steered somewhere they were never told about.</p>
+    <p class="sectionintro">Keep the ask sized to the evidence you actually have. A modest ask fully supported persuades more often than a sweeping ask supported by hope. You can always write the larger piece later, when the evidence has grown. For this piece, ask for what your reasons can carry, and no more.</p>
+
+    <h2 class="sectionhead">Third: build the case</h2>
+    <p class="sectionintro">A case is reasons in order, supported by evidence the reader can check. Put your strongest reason first. Readers weigh early material heavily, and a weak opening reason teaches them to doubt the stronger ones that follow. Give each reason its own space, state it plainly, support it, and then go on to the next. Two or three reasons made fully will carry a piece. Six reasons made thinly will not, because the reader judges the case by its weakest link and remembers the thin parts longest.</p>
+    <p class="sectionintro">Evidence the reader can check means names, dates, figures, and sources that exist outside your page. Abraham Lincoln built his Cooper Union address, delivered in New York on February 27, 1860, on research. He had gone through the records of the founding generation and counted how the men who wrote the Constitution had themselves voted on slavery in the territories. His audience could verify the count. The research did the persuading, because a claim a reader can test is a claim a reader can trust.</p>
+    <article class="device">
+      <h3>The three appeals, in one line each</h3>
+      <p>As you build, check the case against the three appeals, the three routes by which a reader can be reached. <strong>Ethos</strong> is persuasion through the writer's character: the trust a reader grants a writer whose fairness, knowledge, and goodwill are on display. <strong>Pathos</strong> is persuasion through the reader's emotion: the feeling your subject honestly raises, such as pride, anger, or concern. <strong>Logos</strong> is persuasion through the argument itself: the reasons and evidence a reader can check, whoever presents them.</p>
+      <p>A sound case uses all three, in proportion. Logos carries the weight, ethos makes the reader willing to listen, and pathos gives the conclusion its urgency. A case built on feeling alone collapses when the feeling cools. A case built on reasons alone, from a writer the reader does not trust, gets skimmed and set aside. Each appeal gets a full treatment, with worked examples, at <a href="ethos-pathos-logos-examples.html">ethos, pathos, and logos</a>.</p>
+    </article>
+
+    <h2 class="sectionhead">Fourth: answer the other side</h2>
+    <p class="sectionintro">Every real question has another side, and your reader has already heard it, or will hear it an hour after reading you. A piece that never mentions the opposition leaves the reader to meet that opposition alone and undefended. So state the other side's best argument yourself. State it fairly, in words its own supporters would accept. This is called concession when you grant the part of it that is true, and refutation when you answer the rest, and the two work as a pair.</p>
+    <p class="sectionintro">Concession strengthens credibility, which is the practical name for ethos. A writer who grants a true point against his own case has shown the reader something valuable. He has shown that he reports the whole field, not just his corner of it, and that his remaining claims can be trusted the way that granted point was trusted. Then reply. Show where the other side's evidence runs out, or where its conclusion asks for more than its reasons support, and bring your own evidence back to the point of dispute.</p>
+    <p class="sectionintro">Frederick Douglass did this at full scale in Rochester, New York, on July 5, 1852, in the speech now known as "What to the Slave Is the Fourth of July?" He had been invited to celebrate American independence. He began by granting the founding its full glory, in his audience's own values of liberty and self-government, and he granted it sincerely. Then he measured the slaveholding republic against those same values and showed the distance between them. The concession came first, and it is what made the reply impossible to dismiss. He had proven he understood his hearers' beliefs before he asked them to judge by those beliefs.</p>
+
+    <h2 class="sectionhead">Fifth: arrange it, and end with the ask</h2>
+    <p class="sectionintro">Arrangement is the order in which the reader meets your material, and it is a decision, not an accident. A reliable order follows the method itself. Open with the situation your reader already recognizes, so the piece starts on shared ground. State the ask early, so the reader knows what is being decided. Give the reasons in descending order of strength, with the evidence attached to each. Take up the other side after your own case stands, and answer it. Then close.</p>
+    <p class="sectionintro">The close asks for the verdict plainly. Restate the one sentence you settled in the second step, now carrying the weight of everything the reader has just weighed, and say what you want the reader to do or to conclude. Do not trail off into a general reflection. Do not introduce new evidence in the final paragraph, because the reader cannot test it and will feel the unfairness of it. Lincoln ended the Cooper Union address by returning his audience to duty, closing with the charge, "Let us, to the end, dare to do our duty as we understand it." The last line of a persuasive piece should leave the ask ringing, and nothing else competing with it.</p>
+    <p class="sectionintro">Writers have been taught this shape for a very long time. In the medieval schools, students learned the <em>ars dictaminis</em>, the art of letter-writing, from manuals that divided a formal letter into fixed parts. The salutation greeted the reader according to rank, the opening won the reader's goodwill, the narration stated the facts, the petition made the request, and the conclusion closed it. A petition to a bishop or a king was persuasive writing with the steps labeled. The labels have changed since the twelfth century. The steps have not.</p>
+
+    <h2 class="sectionhead">The method on one page</h2>
+    <p class="sectionintro">Compressed into a checklist, the five steps look like this. Run a finished draft against it before you send the piece anywhere.</p>
+    <ul class="points">
+      <li><strong>Name the judge.</strong> Write down the actual reader, and what that reader cares about, in the reader's own terms.</li>
+      <li><strong>State the ask.</strong> One sentence, with a ruling in it, sized to the evidence you have.</li>
+      <li><strong>Build the case.</strong> Strongest reasons first, each one supported by names, dates, figures, and sources the reader can check.</li>
+      <li><strong>Answer the other side.</strong> State its best argument fairly, concede what is true in it, and reply to the rest.</li>
+      <li><strong>Arrange and close.</strong> Shared ground, the ask, the reasons, the reply, and a final paragraph that asks plainly for the verdict.</li>
+    </ul>
+    <p class="sectionintro">Two warnings belong on the same page. The first is that none of this rescues a false claim. Persuasive writing earns a hearing for a case, and a case built on invented evidence will be found out by exactly the readers you most wanted to convince. The second is that the reader's judgment is the reader's own. Your work is to give that judgment good material, in a fair order, with the ask stated in the open. What happens after that is the ruling, and rulings are not yours to write.</p>
+
+    <p class="deckbanner"><strong>The Arm Yourself decks:</strong> the devices this page teaches you to use, as printed cards — for the classroom, the courtroom, and the debate round. $24.95 each. <a href="shop.html">See the decks in the shop →</a></p>
+
+    <p class="deckbanner"><strong>Persuasion starts from the definition and works outward.</strong> Begin with <a href="what-is-rhetoric.html">what rhetoric is</a>, then the situation a piece works in, <a href="rhetorical-situation.html">the rhetorical situation</a>, then the techniques, <a href="persuasive-techniques.html">persuasive techniques</a>, and then the reading side of the craft in <a href="rhetorical-analysis.html">rhetorical analysis</a>. The <a href="https://medievalrhetor.github.io/videos/">video lessons</a> take speeches apart the same way, one device at a time.</p>
+
+    <h2 class="sectionhead">Questions about persuasive writing</h2>
+      <article class="device qa">
+        <h3>How do you start a persuasive essay?</h3>
+        <p>Start by naming your reader and your ask, on paper, before you draft anything. Write down who will decide, what that person cares about, and the one sentence that states what you want. Then open the essay itself with the situation your reader already recognizes and end your first paragraph with that one-sentence ask, so the reader knows from the start what judgment you are asking for.</p>
+      </article>
+      <article class="device qa">
+        <h3>How many arguments should a persuasive essay make?</h3>
+        <p>Make two or three strong arguments, and make each one fully. A reader can hold a small number of reasons in mind, check them, and repeat them to someone else. Five thin arguments invite the reader to pick the weakest one and judge the whole case by it. Order the arguments with the strongest first, support each with evidence the reader can check, and stop when the case is made.</p>
+      </article>
+      <article class="device qa">
+        <h3>How do you answer the other side in persuasive writing?</h3>
+        <p>State the other side's best argument fairly, in words its own supporters would accept. Concede the part of it that is true. Then reply to the rest with your evidence, and show why your ask still stands. Answering fairly builds credibility, because a reader trusts a writer who has plainly heard the strongest objection and has answered it instead of hiding from it.</p>
+      </article>
+      <article class="device qa">
+        <h3>What makes writing persuasive?</h3>
+        <p>Writing is persuasive when a reader can tell who is being asked, what is being asked, and why the ask deserves a yes. The writer names the actual reader, states the request in one sentence, builds the case from reasons and checkable evidence, answers the other side fairly, and ends by asking plainly for the judgment or the action. Vague writing asks for nothing, and it usually gets it.</p>
+      </article>
+  </main>
+
+  <footer><div class="wrap">
+    <p class="signoff">Historical Rhetoric for Modern Fights. — The Medieval Rhetor</p>
+    <p>The method on this page runs on the <a href="devices.html">complete index</a> of the Arm Yourself card decks, built for teachers, students, and anyone who argues. Read the weekly essay at <a href="https://medievalrhetor.substack.com">The Epistola on Substack</a>, or go back to <a href="index.html">the home page</a>.</p>
+  </div></footer>
+</body>
+</html>

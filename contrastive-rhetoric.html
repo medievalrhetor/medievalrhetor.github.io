@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contrastive Rhetoric: How Persuasion Changes Across Cultures</title>
+<meta name="description" content="Contrastive rhetoric: the study of how persuasive habits differ across cultures and languages, from Kaplan's 1966 paper to intercultural rhetoric, comparative rhetoric across Greek, Arabic, Chinese, Indian, and medieval Latin traditions, from The Medieval Rhetor.">
+<link rel="canonical" href="https://medievalrhetor.github.io/contrastive-rhetoric.html">
+<meta name="author" content="Steven Sams">
+<meta property="og:title" content="Contrastive Rhetoric">
+<meta property="og:description" content="Contrastive rhetoric: the study of how persuasive habits differ across cultures and languages, from Kaplan's 1966 paper to intercultural rhetoric, comparative rhetoric across Greek, Arabic, Chinese, Indian, and medieval Latin traditions, from The Medieval Rhetor.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://medievalrhetor.github.io/contrastive-rhetoric.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Contrastive Rhetoric">
+<meta name="twitter:description" content="Contrastive rhetoric: the study of how persuasive habits differ across cultures and languages, from Kaplan's 1966 paper to intercultural rhetoric, comparative rhetoric across Greek, Arabic, Chinese, Indian, and medieval Latin traditions, from The Medieval Rhetor.">
+<link rel="icon" href="data:," />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#112529; --teal-2:#0c1b1f; --ink:#081214; --panel:#162e33; --panel-2:#1a363c;
+    --parchment:#f0e9d0; --parchment-dim:#d8d0b4; --muted:#a8b0a4;
+    --bronze:#b29460; --bronze-bright:#d4af6e; --line:rgba(178,148,96,.32); --line-soft:rgba(240,233,208,.12);
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0; background:var(--ink); color:var(--parchment);
+    font-family:"EB Garamond", Georgia, serif; font-size:19px; line-height:1.6; -webkit-font-smoothing:antialiased}
+  a{color:var(--bronze-bright)}
+  .sans{font-family:"Source Sans 3", system-ui, sans-serif}
+  .wrap{width:min(1120px, calc(100% - 40px)); margin:0 auto}
+  .topstrip{border-bottom:1px solid var(--line-soft); background:rgba(8,18,20,.92); position:sticky; top:0; z-index:20; backdrop-filter:blur(10px)}
+  .topstrip-inner{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 0}
+  .handle{font-family:"Source Sans 3", system-ui, sans-serif; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--bronze-bright); text-decoration:none; font-weight:700; white-space:nowrap}
+  .topnav{display:flex; gap:22px; flex-wrap:wrap; justify-content:flex-end}
+  .topnav a{font-family:"Source Sans 3", system-ui, sans-serif; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--parchment-dim); text-decoration:none; font-weight:600}
+  .topnav a:hover{color:var(--parchment)}
+  .hero{background:radial-gradient(900px 500px at 15% -10%, rgba(178,148,96,.14), transparent 60%), linear-gradient(180deg, var(--teal) 0%, var(--teal-2) 78%, var(--ink) 100%); border-bottom:1px solid var(--line); padding:56px 0 48px}
+  .hero-eyebrow{font-family:"Source Sans 3", system-ui, sans-serif; letter-spacing:.28em; font-size:13px; font-weight:700; text-transform:uppercase; color:var(--bronze-bright); margin:0 0 18px}
+  h1.display{font-family:"Cinzel", serif; font-weight:800; font-size:clamp(36px, 6vw, 64px); line-height:1.02; margin:0 0 18px; color:var(--parchment)}
+  .hero p{max-width:46em; color:var(--parchment-dim); font-size:20px}
+  .hero p strong{color:var(--parchment)}
+  .device{background:var(--panel); border:1px solid var(--line-soft); border-radius:var(--radius); padding:22px 26px; margin:18px 0}
+  .device h3{font-family:"Cinzel", serif; font-size:24px; margin:0 0 8px; color:var(--parchment)}
+  .device p{margin:0 0 12px; color:var(--parchment-dim)}
+  .device p:last-child{margin-bottom:0}
+  .sectionhead{font-family:"Cinzel", serif; font-size:34px; color:var(--bronze-bright); border-bottom:1px solid var(--line); padding-bottom:6px; margin:44px 0 8px}
+  .sectionintro{color:var(--parchment-dim); max-width:46em}
+  .tablewrap{overflow-x:auto; margin:18px 0}
+  table.extable{border-collapse:collapse; width:100%; min-width:760px; background:var(--panel); border:1px solid var(--line-soft); border-radius:var(--radius); overflow:hidden}
+  .extable th{font-family:"Source Sans 3", system-ui, sans-serif; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--bronze); text-align:left; padding:14px 18px; border-bottom:1px solid var(--line); background:var(--panel-2)}
+  .extable td{padding:16px 18px; border-bottom:1px solid var(--line-soft); vertical-align:top; color:var(--parchment-dim); font-size:18px}
+  .extable tr:last-child td{border-bottom:none}
+  .extable td.dname{white-space:nowrap}
+  .extable td.dname a{font-family:"Cinzel", serif; font-size:20px; color:var(--parchment); text-decoration:none}
+  .extable td.dname a:hover{color:var(--bronze-bright)}
+  .dgloss{font-style:italic; font-size:16px; color:var(--bronze-bright); white-space:normal}
+  .deckbanner{margin:22px 0 0; background:var(--panel); border:1px solid var(--line); border-radius:var(--radius);
+    padding:13px 20px; font-family:"Source Sans 3", system-ui, sans-serif; font-size:16.5px; line-height:1.45; color:var(--parchment-dim)}
+  .deckbanner strong{color:var(--parchment)}
+  .deckbanner a{font-weight:700; white-space:nowrap}
+
+  .byline{font-family:"Source Sans 3", system-ui, sans-serif; font-size:14.5px; letter-spacing:.05em; color:var(--muted); margin:16px 0 0}
+  .byline strong{color:var(--parchment)}
+  .tldr{background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--bronze); border-radius:var(--radius); padding:18px 24px; margin:26px 0 4px}
+  .tldr .tldr-label{font-family:"Source Sans 3", system-ui, sans-serif; font-size:12.5px; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--bronze-bright); margin:0 0 8px}
+  .tldr p{margin:0; color:var(--parchment-dim)}
+  .tldr p strong{color:var(--parchment)}
+  ul.points{color:var(--parchment-dim); max-width:46em; margin:8px 0 12px; padding-left:22px}
+  ul.points li{margin:4px 0}
+  ul.points li::marker{color:var(--bronze-bright)}
+  .device ul.points{margin-bottom:0}
+  footer{border-top:1px solid var(--line); margin-top:56px; padding:30px 0 44px; color:var(--muted); font-size:17px}
+  footer .signoff{color:var(--parchment-dim); font-style:italic}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is contrastive rhetoric?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Contrastive rhetoric is the study of how persuasive habits differ across cultures and languages. It compares how writers and speakers in different traditions organize arguments, present evidence, and address their audiences, and it asks where those habits come from. The field began with Robert Kaplan's 1966 paper on cultural thought patterns and now usually goes by the name intercultural rhetoric."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What were Kaplan's doodles, and why were they criticized?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In his 1966 paper, Robert Kaplan drew small diagrams, quickly nicknamed doodles, to show how a paragraph develops in different language groups: a straight line for English, and curves, parallels, and digressions for others. Critics said the drawings reduced whole cultures to single shapes, treated English directness as the standard the others fell short of, and rested on student essays rather than on each tradition's own writing. Kaplan himself said in 1987 that he had overstated the case."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between contrastive rhetoric and intercultural rhetoric?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They name the same field at different stages. Contrastive rhetoric is the older term, from Kaplan's 1966 paper, and it suggests placing two finished national styles side by side. Intercultural rhetoric is the term Ulla Connor proposed for the field's modern form, which studies real texts and real situations, including what happens when writers and readers from different traditions meet in a single piece of writing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does contrastive rhetoric say some cultures argue better than others?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The field's finding is that traditions differ, not that they rank. A style that reads as direct in one tradition can read as rude in another, and a style that reads as respectful in one can read as evasive in another. Each judgment is made by readers trained in a tradition, and the training, not the worth of the culture, explains the judgment."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://medievalrhetor.github.io/contrastive-rhetoric.html#article",
+      "headline": "Contrastive Rhetoric: How Persuasion Changes Across Cultures",
+      "description": "Contrastive rhetoric: the study of how persuasive habits differ across cultures and languages, from Kaplan's 1966 paper to intercultural rhetoric, comparative rhetoric across Greek, Arabic, Chinese, Indian, and medieval Latin traditions, from The Medieval Rhetor.",
+      "url": "https://medievalrhetor.github.io/contrastive-rhetoric.html",
+      "author": {
+        "@id": "https://medievalrhetor.github.io/#steven-sams"
+      },
+      "publisher": {
+        "@id": "https://medievalrhetor.github.io/#organization"
+      },
+      "about": {
+        "@id": "https://medievalrhetor.github.io/contrastive-rhetoric.html"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://medievalrhetor.github.io/#steven-sams",
+      "name": "Steven Sams",
+      "honorificPrefix": "Dr.",
+      "jobTitle": "Rhetorician and educator",
+      "description": "Dr. Steven Sams, The Medieval Rhetor: a PhD in English whose work recovers the rhetorical devices and fallacies of the classical and medieval worlds for modern arguments.",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Georgia State University"
+      },
+      "url": "https://medievalrhetor.github.io/"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://medievalrhetor.github.io/#organization",
+      "name": "The Medieval Rhetor",
+      "url": "https://medievalrhetor.github.io/",
+      "founder": {
+        "@id": "https://medievalrhetor.github.io/#steven-sams"
+      },
+      "sameAs": [
+        "https://bsky.app/profile/armorica9.bsky.social",
+        "https://ko-fi.com/medievalrhetor",
+        "https://medievalrhetor.substack.com",
+        "https://www.facebook.com/100100005047237",
+        "https://www.instagram.com/armorica9/",
+        "https://www.pinterest.com/armorica9/",
+        "https://www.threads.com/@armorica9",
+        "https://www.tiktok.com/@medievalrhetor",
+        "https://www.youtube.com/@stevensams1919"
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <div class="topstrip"><div class="wrap topstrip-inner">
+    <a class="handle" href="index.html">The Medieval Rhetor</a>
+    <nav class="topnav" aria-label="Site">
+      <a href="index.html#point">About</a>
+      <a href="index.html#collections">Collections</a>
+      <a href="https://medievalrhetor.github.io/videos/">Videos</a>
+      <a href="index.html#letter">Newsletter</a>
+      <a href="index.html#games">Games</a>
+      <a href="index.html#follow">Follow</a>
+      <a href="shop.html">The Mercery (My Shop)</a>
+      <a href="devices.html">Rhetorical Devices</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div></div>
+
+  <header class="hero"><div class="wrap">
+    <p class="hero-eyebrow">Comparative Rhetoric</p>
+    <h1 class="display">Contrastive Rhetoric</h1>
+    <p class="byline">By <strong>Dr. Steven Sams</strong>, PhD in English, Georgia State University — The Medieval Rhetor</p>
+    <p>Contrastive rhetoric is the study of how persuasive habits differ across cultures and languages. A paragraph that strikes one reader as clear and honest strikes another as abrupt. An argument that feels thorough to one audience feels evasive to a second audience that was trained to expect the point stated early and defended in a straight line. Neither reader is making a mistake. Each is applying the standards of a tradition, and contrastive rhetoric is the field that studies those standards side by side.</p>
+    <p>It starts from a definition. Rhetoric, as this site uses the word, is <strong>“Speech and writing that prescribes or proscribes behavior or thought.”</strong> (The full argument for that definition is at <a href="what-is-rhetoric.html">What is rhetoric?</a>) Every culture has speech and writing of that kind. What differs is the shape each culture teaches its speakers to give it, the occasions that call for it, and the judges who rule on whether it worked. This page traces the field from its founding paper, through the criticism that paper earned, and into the older traditions the comparison opens up.</p>
+    <p>The method for taking any single text apart is at <a href="rhetorical-analysis.html">rhetorical analysis</a>, and the shape of the occasion a text works in is mapped at <a href="rhetorical-situation.html">the rhetorical situation</a>. — <strong>Dr. Steven Sams, The Medieval Rhetor</strong></p>
+  </div></header>
+
+  <main class="wrap">
+    <div class="tldr">
+      <p class="tldr-label">In short</p>
+      <p><strong>Contrastive rhetoric is the study of how persuasive habits differ across cultures and languages.</strong> The American applied linguist Robert Kaplan named the field in 1966, arguing that writers carry the organizing habits of their first language into a second one. His simple diagrams of paragraph development, nicknamed his doodles, drew heavy criticism for reducing whole cultures to single shapes, and Kaplan himself later said he had overstated the case. The field's modern form, called intercultural rhetoric after a proposal by the applied linguist Ulla Connor, studies real texts and real situations instead of national essences. Its finding, across Greek, Arabic, Chinese, Indian, and medieval Latin traditions, is that no culture's way of arguing is the natural default.</p>
+    </div>
+
+    <h2 class="sectionhead">What contrastive rhetoric is</h2>
+    <p class="sectionintro">The field began as a teacher's observation. In the 1960s, instructors of English in American universities kept meeting essays by international students that were grammatical sentence by sentence and yet struck their readers as disorganized. The sentences were English. The organization was not, or not the organization an American reader had been trained to expect. Contrastive rhetoric is the study that grew out of that gap between sentence-level correctness and whole-text expectation.</p>
+    <p class="sectionintro">Its central claim is modest once it is stated plainly. Writing is learned behavior. A student learns in school, at home, and in religious and civic life what a well-built argument looks like: where the main point belongs, how much background a reader needs first, what counts as evidence, and how directly a writer may disagree. Those lessons differ from place to place because the institutions teaching them differ. When a writer crosses into a second language, the lessons cross too.</p>
+    <p class="sectionintro">Comparative rhetoric is the older and wider cousin of the field: the comparison of whole persuasive traditions across history, including traditions that never met. Contrastive rhetoric in the strict sense began with second-language writing in the twentieth century. In both, the object of study is a habit, not a national character. A habit can be described, taught, and changed. A national character, treated as fixed and inborn, cannot, and the confusion of the two is where the field's troubles started.</p>
+
+    <h2 class="sectionhead">Kaplan's paper and the doodles</h2>
+    <p class="sectionintro">In 1966 the applied linguist Robert B. Kaplan published “Cultural Thought Patterns in Inter-Cultural Education” in the journal <em>Language Learning</em>. He examined roughly six hundred essays written in English by international students and argued that paragraph organization in a second language reflects the rhetorical patterns of the writer's first language and culture. English expository prose, he said, develops in a straight line. Other traditions develop differently, and a student writing English inside another tradition's pattern would produce paragraphs that English-speaking teachers misread as confused.</p>
+    <p class="sectionintro">Kaplan drew the patterns as small diagrams, and the diagrams are what the paper is remembered for. A straight downward line for English. Parallel lines for the group he called Semitic. A spiral for the group he called Oriental. Lines that digress and return for Romance and Russian writing. The drawings were quickly nicknamed the doodles, and the paper became the doodle article. They are memorable, teachable, and far too simple, and all three qualities mattered to what happened next.</p>
+    <article class="device">
+      <h3>The criticism, stated honestly</h3>
+      <p>The objections came from inside the field and they were substantial. The doodles grouped enormous and internally varied traditions under single shapes, so that Chinese, Korean, and Japanese writing shared one spiral. They placed the English straight line in the position of the standard, so the other patterns read as departures from directness rather than as conventions in their own right. And the evidence was student essays written in a second language, from which Kaplan inferred the habits of whole first-language traditions, without accounting for the students' schooling, proficiency, or subject knowledge.</p>
+      <p>Kaplan himself joined the critics. Returning to the paper in 1987, he wrote that he had overstated both the difference and his case, and he clarified that every pattern he had drawn is possible in any language that has written texts. Languages and their schools show preferences, he argued, and preferences are distributed unevenly. They are not cages. That revision is the honest starting point for the modern field: the doodles named a real problem, the expectations readers bring to a text, and then claimed more for their little drawings than drawings can carry.</p>
+    </article>
+
+    <h2 class="sectionhead">From contrastive to intercultural rhetoric</h2>
+    <p class="sectionintro">The field did not die of its criticism. It widened. Through the 1980s and 1990s, researchers compared professional and academic writing as well as student essays, studied whole genres (the recognized kinds of writing a culture produces, such as the research article and the business letter) rather than paragraphs alone, and asked writers and readers about the situations the texts came from. The applied linguist Ulla Connor surveyed and consolidated this work in her 1996 book <em>Contrastive Rhetoric: Cross-Cultural Aspects of Second-Language Writing</em>, which remains a standard account of the field's first thirty years.</p>
+    <p class="sectionintro">Connor then proposed the new name. In work from 2002 onward, she argued that <em>contrastive</em> had come to suggest a static comparison, two finished national styles set side by side and measured against each other. <em>Intercultural rhetoric</em> names what the research had actually become: the study of written discourse between and among people of different cultural backgrounds, including the negotiations that happen when a writer and a reader from different traditions meet inside one text. The older term is still used, especially outside the United States. The newer term carries the field's correction of its founder: study texts in their situations, treat culture as something people do and revise, and never read a habit off a map.</p>
+    <p class="sectionintro">That correction changes the research question. The early field asked which shape a culture's paragraphs take. The modern field asks who wrote this text, for which readers, under what institutional rules, and with what training. Those are the same questions a <a href="rhetorical-analysis.html">rhetorical analysis</a> asks of any single speech, asked now across a cultural border. The situation comes first, and the pattern, if there is one, has to be earned from evidence inside it.</p>
+
+    <h2 class="sectionhead">How traditions actually differ</h2>
+    <p class="sectionintro">The safest way to compare traditions is to anchor each one in its institutions: who was trained, who judged, and what the prize was. Five traditions show how much of what looks like a cultural style is an institution's training showing through.</p>
+    <article class="device">
+      <h3>Greece: the agon</h3>
+      <p>In fifth-century BCE Athens, persuasion was a public contest. The Greek word is <em>agon</em>, a contest or struggle, and the word names the shape of the occasion. Citizens argued policy in the assembly, where the assembled people voted, and prosecuted and defended cases in the law courts, where large juries of citizens decided. A speech was built to defeat the opposing speech in front of judges who would rule that day. Direct statement of one's case, orderly proof, and open refutation of the other side were prized because the contest rewarded them. The habits later codified by Greek and Roman teachers, and inherited by European and American schooling, grew out of that courtroom and assembly floor. They are the product of a place and a procedure, not a law of thought.</p>
+    </article>
+    <article class="device">
+      <h3>The Arabic tradition: balagha</h3>
+      <p><em>Balagha</em> is the Arabic science of eloquence: the disciplined study of how speech achieves clarity, force, and fittingness for its occasion. It grew in large part from a theological and literary problem, the doctrine of <em>i'jaz</em>, the inimitability of the Qur'an, the belief that the Qur'an's language cannot be matched by human speech. To explain wherein that unmatched quality lay, scholars had to build a precise account of what makes any utterance effective, and that account became a rhetoric. An early master was al-Jahiz of Basra, who died in 868 or 869 and whose <em>Book of Eloquence and Exposition</em> ranged over speakers, audiences, and the fit between words and occasion. Later scholars, among them Abd al-Qahir al-Jurjani in the eleventh century, gave the science its mature form. Where the Greek art grew from the courtroom, balagha grew from scripture, poetry, and the sermon, and it weighted aptness and resonance accordingly.</p>
+    </article>
+    <article class="device">
+      <h3>China: the examination essay</h3>
+      <p>For much of imperial Chinese history, the decisive persuasive occasion was not a court or an assembly but an examination hall. The civil service examinations, the <em>keju</em> system, selected officials through written tests on the Confucian classics, the authoritative texts of the Confucian tradition. A candidate persuaded examiners, and through them the state, that he had mastered the classics and could write about them in the prescribed form. Under the Ming dynasty (1368 to 1644) and the Qing dynasty (1644 to 1912), that form hardened into the eight-legged essay, a composition of fixed sections, several built as balanced parallel passages on a set topic from the classics. Mastery of inherited form and fidelity to authoritative texts were the virtues the institution rewarded, because it was staffing a bureaucracy, not staging a contest. The difference from a tradition that prizes open refutation lies in the training, not in the minds of the writers.</p>
+    </article>
+    <article class="device">
+      <h3>India: the rules of honest debate</h3>
+      <p>Indian traditions of formal debate asked a question the Greek contest did not put at its center: what distinguishes arguing to learn from arguing to win? The Nyaya school, one of the classical schools of Indian philosophy, set out its answer in the <em>Nyaya Sutras</em>, a text attributed to the sage Gautama and compiled over the early centuries of the common era, with roots in older debate practice. Nyaya analysis is a logic, a theory of how claims are known and proved. Its formal proof has five members, or steps: the thesis, the reason, the example, the application, and the conclusion. The example is the telling step. A general rule must be shown holding in a case both sides accept, as smoke points to fire in a kitchen, before it is applied to the case in dispute.</p>
+      <p>The same text sorts debate itself into three kinds. <em>Vada</em> is honest discussion, in which both sides argue from accepted means of knowledge and aim at the truth. <em>Jalpa</em> is wrangling, argument aimed at victory, where quibbling and trick answers are permitted. <em>Vitanda</em> is refutation only, attacking the other side's thesis while defending none of one's own. A tradition that names those three and ranks the first above the others has built the ethics of argument into the art itself.</p>
+    </article>
+    <article class="device">
+      <h3>Medieval Latin Europe: the letter and the sermon</h3>
+      <p>Medieval Latin Europe inherited Greek and Roman rhetoric and rebuilt it for a world of distant courts and a preaching church. From around 1100, Italian teachers developed the <em>ars dictaminis</em>, the art of letter writing, because governments and church offices now ran on correspondence. Its manuals divide the letter into set parts, a salutation fitted to the rank of writer and recipient, a securing of the reader's goodwill, a statement of the matter, a petition, and a conclusion. Persuasion here is a matter of correct form and correct deference, judged by officials who expected both. Beside it stood the <em>ars praedicandi</em>, the art of preaching, whose manuals taught clergy how to build a sermon on a scriptural theme for a congregation. One tradition among many, Latin Europe's version shows the general rule of this page: the dominant institution, there the chancery and the pulpit, decides what good persuasion looks like.</p>
+    </article>
+
+    <h2 class="sectionhead">Why it matters</h2>
+    <p class="sectionintro">The practical lesson comes first. A writer addressing readers from another tradition is making choices whether they know it or not. Where to state the point. How much context to supply first. Whether to answer objections openly or to let the structure carry them. Each choice reads one way to readers trained at home and another way to readers trained elsewhere, and the writer who does not know a second set of expectations exists will mistake a difference of convention for a failure of intelligence, in one direction or the other. Teachers meet this in student essays, and anyone who writes for an international audience meets it in the replies.</p>
+    <p class="sectionintro">The larger lesson is about the home tradition. The habits a reader calls clear, direct, and logical are habits, learned from institutions that rewarded them. The Athenian jury, the Baghdadi study of scripture, the Chinese examination hall, the Indian debate ground, and the medieval chancery each produced a coherent account of what a good argument is, and none of them is the default setting of the human mind. That is not a claim that all styles are equal for every purpose. A form fitted to staffing a bureaucracy serves a courtroom badly, and a form fitted to a courtroom serves a sermon badly. Fit is the standard, and fit is judged against an audience and an occasion, as the <a href="rhetorical-situation.html">rhetorical situation</a> lays out. Contrastive rhetoric, done carefully, replaces the question of whose way of arguing is natural with the better question of whose way fits this audience, this judge, and this moment.</p>
+
+    <p class="deckbanner"><strong>The Arm Yourself decks:</strong> the devices named across the traditions on this page, as printed cards, for the classroom, the courtroom, and the debate round. $24.95 each. <a href="shop.html">See the decks in the shop →</a></p>
+
+    <p class="deckbanner"><strong>Comparison starts from the definition and works outward.</strong> Begin with <a href="what-is-rhetoric.html">what rhetoric is</a>, then the situation it works in, <a href="rhetorical-situation.html">the rhetorical situation</a>, then the method for a single text, <a href="rhetorical-analysis.html">rhetorical analysis</a>, and then the working parts in the <a href="devices.html">complete index of rhetorical devices</a>. The <a href="https://medievalrhetor.github.io/videos/">video lessons</a> take speeches apart the same way, one device at a time.</p>
+
+    <h2 class="sectionhead">Questions about contrastive rhetoric</h2>
+      <article class="device qa">
+        <h3>What is contrastive rhetoric?</h3>
+        <p>Contrastive rhetoric is the study of how persuasive habits differ across cultures and languages. It compares how writers and speakers in different traditions organize arguments, present evidence, and address their audiences, and it asks where those habits come from. The field began with Robert Kaplan's 1966 paper on cultural thought patterns and now usually goes by the name intercultural rhetoric.</p>
+      </article>
+      <article class="device qa">
+        <h3>What were Kaplan's doodles, and why were they criticized?</h3>
+        <p>In his 1966 paper, Robert Kaplan drew small diagrams, quickly nicknamed doodles, to show how a paragraph develops in different language groups: a straight line for English, and curves, parallels, and digressions for others. Critics said the drawings reduced whole cultures to single shapes, treated English directness as the standard the others fell short of, and rested on student essays rather than on each tradition's own writing. Kaplan himself said in 1987 that he had overstated the case.</p>
+      </article>
+      <article class="device qa">
+        <h3>What is the difference between contrastive rhetoric and intercultural rhetoric?</h3>
+        <p>They name the same field at different stages. Contrastive rhetoric is the older term, from Kaplan's 1966 paper, and it suggests placing two finished national styles side by side. Intercultural rhetoric is the term Ulla Connor proposed for the field's modern form, which studies real texts and real situations, including what happens when writers and readers from different traditions meet in a single piece of writing.</p>
+      </article>
+      <article class="device qa">
+        <h3>Does contrastive rhetoric say some cultures argue better than others?</h3>
+        <p>No. The field's finding is that traditions differ, not that they rank. A style that reads as direct in one tradition can read as rude in another, and a style that reads as respectful in one can read as evasive in another. Each judgment is made by readers trained in a tradition, and the training, not the worth of the culture, explains the judgment.</p>
+      </article>
+  </main>
+
+  <footer><div class="wrap">
+    <p class="signoff">Historical Rhetoric for Modern Fights. — The Medieval Rhetor</p>
+    <p>The method on this page runs on the <a href="devices.html">complete index</a> of the Arm Yourself card decks, built for teachers, students, and anyone who argues. Read the weekly essay at <a href="https://medievalrhetor.substack.com">The Epistola on Substack</a>, or go back to <a href="index.html">the home page</a>.</p>
+  </div></footer>
+</body>
+</html>

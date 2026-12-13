@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rhetorical Analysis: How to Understand the Persuasion Behind the Words</title>
+<meta name="description" content="Rhetorical analysis: what it is, the questions an analyst asks, the three appeals, and a worked example — Lincoln at Gettysburg — from The Medieval Rhetor.">
+<link rel="canonical" href="https://medievalrhetor.github.io/rhetorical-analysis.html">
+<meta name="author" content="Steven Sams">
+<meta property="og:title" content="Rhetorical Analysis">
+<meta property="og:description" content="Rhetorical analysis: what it is, the questions an analyst asks, the three appeals, and a worked example — Lincoln at Gettysburg — from The Medieval Rhetor.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://medievalrhetor.github.io/rhetorical-analysis.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rhetorical Analysis">
+<meta name="twitter:description" content="Rhetorical analysis: what it is, the questions an analyst asks, the three appeals, and a worked example — Lincoln at Gettysburg — from The Medieval Rhetor.">
+<link rel="icon" href="data:," />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#112529; --teal-2:#0c1b1f; --ink:#081214; --panel:#162e33; --panel-2:#1a363c;
+    --parchment:#f0e9d0; --parchment-dim:#d8d0b4; --muted:#a8b0a4;
+    --bronze:#b29460; --bronze-bright:#d4af6e; --line:rgba(178,148,96,.32); --line-soft:rgba(240,233,208,.12);
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0; background:var(--ink); color:var(--parchment);
+    font-family:"EB Garamond", Georgia, serif; font-size:19px; line-height:1.6; -webkit-font-smoothing:antialiased}
+  a{color:var(--bronze-bright)}
+  .sans{font-family:"Source Sans 3", system-ui, sans-serif}
+  .wrap{width:min(1120px, calc(100% - 40px)); margin:0 auto}
+  .topstrip{border-bottom:1px solid var(--line-soft); background:rgba(8,18,20,.92); position:sticky; top:0; z-index:20; backdrop-filter:blur(10px)}
+  .topstrip-inner{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 0}
+  .handle{font-family:"Source Sans 3", system-ui, sans-serif; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--bronze-bright); text-decoration:none; font-weight:700; white-space:nowrap}
+  .topnav{display:flex; gap:22px; flex-wrap:wrap; justify-content:flex-end}
+  .topnav a{font-family:"Source Sans 3", system-ui, sans-serif; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--parchment-dim); text-decoration:none; font-weight:600}
+  .topnav a:hover{color:var(--parchment)}
+  .hero{background:radial-gradient(900px 500px at 15% -10%, rgba(178,148,96,.14), transparent 60%), linear-gradient(180deg, var(--teal) 0%, var(--teal-2) 78%, var(--ink) 100%); border-bottom:1px solid var(--line); padding:56px 0 48px}
+  .hero-eyebrow{font-family:"Source Sans 3", system-ui, sans-serif; letter-spacing:.28em; font-size:13px; font-weight:700; text-transform:uppercase; color:var(--bronze-bright); margin:0 0 18px}
+  h1.display{font-family:"Cinzel", serif; font-weight:800; font-size:clamp(36px, 6vw, 64px); line-height:1.02; margin:0 0 18px; color:var(--parchment)}
+  .hero p{max-width:46em; color:var(--parchment-dim); font-size:20px}
+  .hero p strong{color:var(--parchment)}
+  .device{background:var(--panel); border:1px solid var(--line-soft); border-radius:var(--radius); padding:22px 26px; margin:18px 0}
+  .device h3{font-family:"Cinzel", serif; font-size:24px; margin:0 0 8px; color:var(--parchment)}
+  .device p{margin:0 0 12px; color:var(--parchment-dim)}
+  .device p:last-child{margin-bottom:0}
+  .sectionhead{font-family:"Cinzel", serif; font-size:34px; color:var(--bronze-bright); border-bottom:1px solid var(--line); padding-bottom:6px; margin:44px 0 8px}
+  .sectionintro{color:var(--parchment-dim); max-width:46em}
+  .tablewrap{overflow-x:auto; margin:18px 0}
+  table.extable{border-collapse:collapse; width:100%; min-width:760px; background:var(--panel); border:1px solid var(--line-soft); border-radius:var(--radius); overflow:hidden}
+  .extable th{font-family:"Source Sans 3", system-ui, sans-serif; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--bronze); text-align:left; padding:14px 18px; border-bottom:1px solid var(--line); background:var(--panel-2)}
+  .extable td{padding:16px 18px; border-bottom:1px solid var(--line-soft); vertical-align:top; color:var(--parchment-dim); font-size:18px}
+  .extable tr:last-child td{border-bottom:none}
+  .extable td.dname{white-space:nowrap}
+  .extable td.dname a{font-family:"Cinzel", serif; font-size:20px; color:var(--parchment); text-decoration:none}
+  .extable td.dname a:hover{color:var(--bronze-bright)}
+  .dgloss{font-style:italic; font-size:16px; color:var(--bronze-bright); white-space:normal}
+  .deckbanner{margin:22px 0 0; background:var(--panel); border:1px solid var(--line); border-radius:var(--radius);
+    padding:13px 20px; font-family:"Source Sans 3", system-ui, sans-serif; font-size:16.5px; line-height:1.45; color:var(--parchment-dim)}
+  .deckbanner strong{color:var(--parchment)}
+  .deckbanner a{font-weight:700; white-space:nowrap}
+
+  .byline{font-family:"Source Sans 3", system-ui, sans-serif; font-size:14.5px; letter-spacing:.05em; color:var(--muted); margin:16px 0 0}
+  .byline strong{color:var(--parchment)}
+  .tldr{background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--bronze); border-radius:var(--radius); padding:18px 24px; margin:26px 0 4px}
+  .tldr .tldr-label{font-family:"Source Sans 3", system-ui, sans-serif; font-size:12.5px; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--bronze-bright); margin:0 0 8px}
+  .tldr p{margin:0; color:var(--parchment-dim)}
+  .tldr p strong{color:var(--parchment)}
+  ul.points{color:var(--parchment-dim); max-width:46em; margin:8px 0 12px; padding-left:22px}
+  ul.points li{margin:4px 0}
+  ul.points li::marker{color:var(--bronze-bright)}
+  .device ul.points{margin-bottom:0}
+  footer{border-top:1px solid var(--line); margin-top:56px; padding:30px 0 44px; color:var(--muted); font-size:17px}
+  footer .signoff{color:var(--parchment-dim); font-style:italic}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a rhetorical analysis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A rhetorical analysis is a study of how a text persuades. It identifies who is speaking, who is addressed, who decides, and what the occasion is, then names the appeals and devices the speaker uses and judges whether they work on that audience. It examines the choices behind a speech rather than agreeing or disagreeing with its claims."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you write a rhetorical analysis essay?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start with the situation, not the text. Name the speaker, the audience, the judge, and the occasion in your first paragraph. Then take the text's main choices in order (its opening, its order of arguments, its stories, its key words) and show what each choice does to the audience, naming the appeals and devices as you go. Close with a judgment: whether the choices fit the audience and the occasion, and whether they worked."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between rhetorical analysis and a summary?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A summary retells what a text says, shorter and in the same order. A rhetorical analysis explains how the text works on its audience: the choices the speaker made, the appeals and devices used, and whether they persuaded. A summary can be written without any judgment about effect. An analysis cannot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are ethos, pathos, and logos in rhetorical analysis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They are the three appeals the analyst checks first, named by Aristotle. Ethos is persuasion through the speaker's character, the trust the audience grants. Pathos is persuasion through the audience's emotion, the feeling the speech raises. Logos is persuasion through the argument itself, the reasons and evidence a hearer can check. Most speeches use all three at once, and naming which one carries the weight is the heart of the analysis."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://medievalrhetor.github.io/rhetorical-analysis.html#article",
+      "headline": "Rhetorical Analysis: How to Understand the Persuasion Behind the Words",
+      "description": "Rhetorical analysis: what it is, the questions an analyst asks, the three appeals, and a worked example \u2014 Lincoln at Gettysburg \u2014 from The Medieval Rhetor.",
+      "url": "https://medievalrhetor.github.io/rhetorical-analysis.html",
+      "author": {
+        "@id": "https://medievalrhetor.github.io/#steven-sams"
+      },
+      "publisher": {
+        "@id": "https://medievalrhetor.github.io/#organization"
+      },
+      "about": {
+        "@id": "https://medievalrhetor.github.io/rhetorical-analysis.html"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://medievalrhetor.github.io/#steven-sams",
+      "name": "Steven Sams",
+      "honorificPrefix": "Dr.",
+      "jobTitle": "Rhetorician and educator",
+      "description": "Dr. Steven Sams, The Medieval Rhetor: a PhD in English whose work recovers the rhetorical devices and fallacies of the classical and medieval worlds for modern arguments.",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Georgia State University"
+      },
+      "url": "https://medievalrhetor.github.io/"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://medievalrhetor.github.io/#organization",
+      "name": "The Medieval Rhetor",
+      "url": "https://medievalrhetor.github.io/",
+      "founder": {
+        "@id": "https://medievalrhetor.github.io/#steven-sams"
+      },
+      "sameAs": [
+        "https://bsky.app/profile/armorica9.bsky.social",
+        "https://ko-fi.com/medievalrhetor",
+        "https://medievalrhetor.substack.com",
+        "https://www.facebook.com/100100005047237",
+        "https://www.instagram.com/armorica9/",
+        "https://www.pinterest.com/armorica9/",
+        "https://www.threads.com/@armorica9",
+        "https://www.tiktok.com/@medievalrhetor",
+        "https://www.youtube.com/@stevensams1919"
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <div class="topstrip"><div class="wrap topstrip-inner">
+    <a class="handle" href="index.html">The Medieval Rhetor</a>
+    <nav class="topnav" aria-label="Site">
+      <a href="index.html#point">About</a>
+      <a href="index.html#collections">Collections</a>
+      <a href="https://medievalrhetor.github.io/videos/">Videos</a>
+      <a href="index.html#letter">Newsletter</a>
+      <a href="index.html#games">Games</a>
+      <a href="index.html#follow">Follow</a>
+      <a href="shop.html">The Mercery (My Shop)</a>
+      <a href="devices.html">Rhetorical Devices</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div></div>
+
+  <header class="hero"><div class="wrap">
+    <p class="hero-eyebrow">The Method</p>
+    <h1 class="display">Rhetorical Analysis</h1>
+    <p class="byline">By <strong>Dr. Steven Sams</strong>, PhD in English, Georgia State University — The Medieval Rhetor</p>
+    <p>Rhetorical analysis is the practice of taking a speech, a text, or an image apart to see how it persuades. One speech changes minds and another barely gets a reaction, and the difference is usually not in what the two speakers said. It is in the choices underneath the saying. The analyst recovers those choices. Who is speaking, and what do they want? Who is being addressed, and who actually decides? What means does the speech use to work on them?</p>
+    <p>It starts from a definition. Rhetoric, as this site uses the word, is <strong>“Speech and writing that prescribes or proscribes behavior or thought”</strong> — the mechanics of ought, the way words tell people what they must do and what they must not do. (The full argument for that definition is at <a href="what-is-rhetoric.html">What is rhetoric?</a>) Rhetorical analysis turns the definition on a real text and asks how this piece of speech prescribes or proscribes, and whether the prescription lands.</p>
+    <p>This page is the method. The parts it names are treated across the site: the situation in <a href="rhetorical-situation.html">the rhetorical situation</a>, the appeals in <a href="ethos-pathos-logos-examples.html">ethos, pathos, and logos</a>, and the working parts in the <a href="devices.html">complete index of rhetorical devices</a>. — <strong>Dr. Steven Sams, The Medieval Rhetor</strong></p>
+  </div></header>
+
+  <main class="wrap">
+    <div class="tldr">
+      <p class="tldr-label">In short</p>
+      <p><strong>Rhetorical analysis is the study of how a text persuades.</strong> The analyst names who is speaking, who is addressed, who decides, and what the occasion demands. Then the analyst identifies the appeals and devices the speaker used and judges whether they worked on that audience. It is not a summary, which retells what a text says, and it is not literary analysis, which studies how a text means. Rhetorical analysis asks what a text does to the people it reaches. This page lays out the questions, the toolkit, and a worked example, Lincoln at Gettysburg.</p>
+    </div>
+
+    <h2 class="sectionhead">What rhetorical analysis is</h2>
+    <p class="sectionintro">A speech is a set of choices. Every sentence in it was picked over another sentence the speaker could have used, and the picking was done with an audience in mind. Rhetorical analysis is the disciplined recovery of those choices and their likely effects. It asks what the speaker did, in plain words, and then asks what the doing accomplishes.</p>
+    <p class="sectionintro">The practice is old. Teachers in Greece and Rome trained their students to take speeches apart this way, naming the parts and testing each one against the audience it faced. In 1939 the American critic Kenneth Burke did it to Hitler’s <em>Mein Kampf</em> while the United States was still at peace, and showed that propaganda is a structure of choices, and that a structure built by choices can be taken apart by analysis. The method has not changed. Only the speeches have.</p>
+    <p class="sectionintro">One boundary matters. Analysis is not agreement. A speech can be masterfully built and wrong on the facts, and a clumsy speech can be true. The analyst judges the workmanship first: whether the choices fit the audience and the occasion, and whether they did the work they were built to do. Agreement comes later, and it is a separate act.</p>
+
+    <h2 class="sectionhead">The analyst’s first questions</h2>
+    <p class="sectionintro">Before any technique gets named, five questions fix the ground. Together they describe the rhetorical situation, the shape of the occasion the speech had to work in. A choice that looks strange on the page often makes sense once the situation is named, and a choice that sounds fine can be exposed as aimed at the wrong person entirely.</p>
+    <div class="tablewrap">
+      <table class="extable">
+        <thead><tr><th>Question</th><th>What you are looking for</th></tr></thead>
+        <tbody>
+        <tr>
+          <td class="dname">Who is speaking?</td>
+          <td>The speaker’s position, record, and stake in the outcome. What does this person gain if the audience agrees? A claim lands differently from a disinterested witness than from a person selling the remedy.</td>
+        </tr>
+        <tr>
+          <td class="dname">Who is addressed?</td>
+          <td>The audience the words were built for, and what that audience already believes. Persuasion starts from the hearers’ convictions, not the speaker’s, so the beliefs in the room set the limits of what can be argued.</td>
+        </tr>
+        <tr>
+          <td class="dname">Who decides?</td>
+          <td>The judge: whoever holds the ruling the speech wants. A jury, a voter, a buyer, a committee with a budget. Sometimes the judge and the audience are the same people. Sometimes the speech is aimed past the judge at the crowd watching, hoping the crowd’s reaction presses on the ruling.</td>
+        </tr>
+        <tr>
+          <td class="dname">What is the occasion?</td>
+          <td>The event that called the speech forth, and the moment it had to land in. The Greeks had a word for the ripe moment, <em>kairos</em>: the opening that will not stay open. A dedication, a verdict, a funeral, and a product launch each permit different speeches.</td>
+        </tr>
+        <tr>
+          <td class="dname">What is being asked?</td>
+          <td>The decision, the action, or the change of mind the speech wants at the end. Some speeches ask openly. Others ask for something smaller first, a concession or a delay, and the small ask is the tell.</td>
+        </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="sectionintro">The full framework, with the claimant who presses the case, the accused who answers it, the judge, the audience, and the platform that rules on who gets heard at all, is mapped at <a href="rhetorical-situation.html">the rhetorical situation</a>. Name the parts before naming the techniques. Most bad analysis is a technique named in a situation nobody bothered to describe.</p>
+
+    <h2 class="sectionhead">The toolkit: the three appeals</h2>
+    <p class="sectionintro">With the situation fixed, the analyst sorts the speech’s means. Aristotle’s three appeals are the first sort, and they cover most of what a persuader can do. Each gets a full treatment, with worked examples, at <a href="ethos-pathos-logos-examples.html">ethos, pathos, and logos</a>.</p>
+    <article class="device">
+      <h3>The three appeals, in one line each</h3>
+      <p><strong>Ethos</strong> is persuasion through the speaker’s character: the trust an audience grants a person whose judgment, virtue, and goodwill it has audited. <strong>Pathos</strong> is persuasion through the audience’s emotion: the feeling a speech raises in its hearers before it asks them to judge. <strong>Logos</strong> is persuasion through the argument itself: the reasons and evidence a hearer can check, whoever presents them.</p>
+      <p>Below the appeals sit the devices, the named techniques that do the appeals’ work in particular cases. A question asked with no answer expected, a story set beside a claim to stand for a whole class of cases, a concession made early to buy credit for the argument that follows. Each device is defined in plain words, with its own worked example, in the <a href="devices.html">complete index of rhetorical devices</a> and the selection at <a href="rhetorical-devices-examples.html">rhetorical devices with examples</a>. Naming the appeal tells you where the pressure is applied. Naming the device tells you how.</p>
+    </article>
+
+    <h2 class="sectionhead">A worked example: Lincoln at Gettysburg</h2>
+    <p class="sectionintro">On November 19, 1863, Abraham Lincoln spoke at the dedication of the Soldiers’ National Cemetery at Gettysburg, Pennsylvania, four and a half months after the battle. Edward Everett, the most famous orator in America, spoke first and held the crowd for two hours. Lincoln spoke for about two minutes. The analysis of his two minutes is still finding more in them than the two hours contain.</p>
+      <article class="device">
+        <h3>The Gettysburg Address, taken apart</h3>
+        <p>The occasion was a cemetery dedication, and the expected speech was a eulogy. Praise the dead, consecrate the ground, go home. Lincoln’s first choice was to refuse that frame. He barely describes the battle at all. He reaches back eighty-seven years, “four score and seven years ago,” to the founding, and defines the war as a test of whether a nation dedicated to the proposition that all men are created equal can last. Every later sentence works inside that definition.</p>
+        <p>His ethos is built by lowering himself. “We cannot dedicate, we cannot consecrate, we cannot hallow this ground,” he says, because the soldiers already have. The commander in chief stands below the men he commanded, and the audience’s trust follows the humility. His pathos is grief, but grief turned toward obligation rather than despair: the dead have done the consecrating, so the feeling in the crowd is aimed at a debt, not at sorrow for its own sake.</p>
+        <p>His logos is a compressed proof. The nation was dedicated to a proposition. The war is testing whether it can endure. The dead have advanced the work and cannot finish it. Therefore the living must. The conclusion is the ask, and it is stated as a ruling the audience is asked to hand down on itself: “that this government of the people, by the people, for the people, shall not perish from the earth.” There is no judge at Gettysburg but the audience. Lincoln makes the mourners the court, and asks them to rule for continuing.</p>
+        <p>The fit is the lesson. Every choice answers the situation: a president who cannot win the argument by rank, speaking at a grave, to people whose sons are in it. He gives them a definition of the war large enough to bury their dead in, and a task sized to the definition. The two hours are forgotten. The two minutes are memorized by schoolchildren.</p>
+      </article>
+
+    <h2 class="sectionhead">Not a summary, not literary analysis</h2>
+    <p class="sectionintro">Students meet three assignments that look alike and are not. A summary answers one question: what did it say? It retells the text, shorter, in the text’s own order, and it judges nothing. Literary analysis answers a different question: how does it mean? It studies the made-ness of the text, its images, symbols, and structures, the way a reader studies a poem.</p>
+    <p class="sectionintro">Rhetorical analysis answers a third question: what does it do, and to whom? It treats the text as an act performed on an audience at a particular moment, and it ends in a judgment about effect. Did the choices fit this audience, on this occasion? Did they work? A summary can be finished without any view about effect. An analysis that never reaches a judgment about effect has not finished.</p>
+
+    <h2 class="sectionhead">Doing it yourself</h2>
+    <p class="sectionintro">The method compresses into six passes over the text. They work on a speech, an advertisement, an editorial, or a post.</p>
+    <ul class="points">
+      <li><strong>Read the text twice.</strong> The first pass is for what it says. The second is for what it does.</li>
+      <li><strong>Name the situation.</strong> Speaker, audience, judge, occasion, and the ask. Write them down before writing anything else.</li>
+      <li><strong>Mark the choices.</strong> The opening, the order of the arguments, the stories chosen, the words repeated, and the words conspicuously avoided.</li>
+      <li><strong>Sort the appeals.</strong> Where is trust being built? Where is feeling being raised? Where is proof being offered?</li>
+      <li><strong>Name the devices.</strong> The techniques doing the work have names, and the names have definitions. The <a href="devices.html">index on this site</a> gives each one in plain words.</li>
+      <li><strong>Judge the fit.</strong> Did the choices match this audience and this occasion? Did they work? Say why, from the evidence of the text.</li>
+    </ul>
+
+    <p class="deckbanner"><strong>The Arm Yourself decks:</strong> the devices this page teaches you to spot, as printed cards — for the classroom, the courtroom, and the debate round. $24.95 each. <a href="shop.html">See the decks in the shop →</a></p>
+
+    <p class="deckbanner"><strong>Analysis starts from the definition and works outward.</strong> Begin with <a href="what-is-rhetoric.html">what rhetoric is</a>, then the situation it works in, <a href="rhetorical-situation.html">the rhetorical situation</a>, then the appeals, <a href="ethos-pathos-logos-examples.html">ethos, pathos, and logos</a>, and then the working parts in the <a href="devices.html">complete index of rhetorical devices</a>. The <a href="https://medievalrhetor.github.io/videos/">video lessons</a> take speeches apart the same way, one device at a time.</p>
+
+    <h2 class="sectionhead">Questions about rhetorical analysis</h2>
+      <article class="device qa">
+        <h3>What is a rhetorical analysis?</h3>
+        <p>A rhetorical analysis is a study of how a text persuades. It identifies who is speaking, who is addressed, who decides, and what the occasion is, then names the appeals and devices the speaker uses and judges whether they work on that audience. It examines the choices behind a speech rather than agreeing or disagreeing with its claims.</p>
+      </article>
+      <article class="device qa">
+        <h3>How do you write a rhetorical analysis essay?</h3>
+        <p>Start with the situation, not the text. Name the speaker, the audience, the judge, and the occasion in your first paragraph. Then take the text’s main choices in order (its opening, its order of arguments, its stories, its key words) and show what each choice does to the audience, naming the appeals and devices as you go. Close with a judgment: whether the choices fit the audience and the occasion, and whether they worked.</p>
+      </article>
+      <article class="device qa">
+        <h3>What is the difference between rhetorical analysis and a summary?</h3>
+        <p>A summary retells what a text says, shorter and in the same order. A rhetorical analysis explains how the text works on its audience: the choices the speaker made, the appeals and devices used, and whether they persuaded. A summary can be written without any judgment about effect. An analysis cannot.</p>
+      </article>
+      <article class="device qa">
+        <h3>What are ethos, pathos, and logos in rhetorical analysis?</h3>
+        <p>They are the three appeals the analyst checks first, named by Aristotle. Ethos is persuasion through the speaker’s character, the trust the audience grants. Pathos is persuasion through the audience’s emotion, the feeling the speech raises. Logos is persuasion through the argument itself, the reasons and evidence a hearer can check. Most speeches use all three at once, and naming which one carries the weight is the heart of the analysis.</p>
+      </article>
+  </main>
+
+  <footer><div class="wrap">
+    <p class="signoff">Historical Rhetoric for Modern Fights. — The Medieval Rhetor</p>
+    <p>The method on this page runs on the <a href="devices.html">complete index</a> of the Arm Yourself card decks, built for teachers, students, and anyone who argues. Read the weekly essay at <a href="https://medievalrhetor.substack.com">The Epistola on Substack</a>, or go back to <a href="index.html">the home page</a>.</p>
+  </div></footer>
+</body>
+</html>
